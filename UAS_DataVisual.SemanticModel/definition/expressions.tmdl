@@ -1,0 +1,5 @@
+expression Folder_Data = "C:\Users\muham\Downloads\Uas_DataVisual\" meta [IsParameterQuery=true, Type="Text", IsParameterQueryRequired=true]
+	lineageTag: fb16e58b-10c6-4916-bc92-ab673796964f
+
+	annotation PBI_ResultType = Text
+

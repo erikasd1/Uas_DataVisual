@@ -1,0 +1,5505 @@
+cultureInfo en-US
+
+	linguisticMetadata =
+			{
+			  "Version": "4.1.0",
+			  "Language": "en-US",
+			  "Entities": {
+			    "gempa.jumlah_gempa": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Gempa",
+			          "ConceptualProperty": "Jumlah Gempa"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "jumlah gempa": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "Jumlah Gempa (BMKG)": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        }
+			      ]
+			    },
+			    "gempa.gempa_m5": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Gempa",
+			          "ConceptualProperty": "Gempa M≥5"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "gempa m≥5": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "Gempa M ≥ 5,0": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        }
+			      ]
+			    },
+			    "gempa.magnitudo_maks": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Gempa",
+			          "ConceptualProperty": "Magnitudo Maks"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "magnitudo maks": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "Magnitudo Tertinggi": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        }
+			      ]
+			    },
+			    "gempa.gempa_m6": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Gempa",
+			          "ConceptualProperty": "Gempa M≥6"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "gempa m≥6": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "Gempa M ≥ 6,0 (BMKG)": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        }
+			      ]
+			    },
+			    "bencana.jumlah_kejadian": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Bencana",
+			          "ConceptualProperty": "Jumlah Kejadian"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "jumlah kejadian": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "Kejadian Bencana": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        }
+			      ]
+			    },
+			    "bencana.korban_meninggal": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Bencana",
+			          "ConceptualProperty": "Korban Meninggal"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "korban meninggal": {
+			            "State": "Generated"
+			          }
+			        }
+			      ]
+			    },
+			    "bencana.total_rumah_rusak": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Bencana",
+			          "ConceptualProperty": "Total Rumah Rusak"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "total rumah rusak": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "aggregate rumah rusak": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.591
+			          }
+			        },
+			        {
+			          "overall rumah rusak": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.591
+			          }
+			        },
+			        {
+			          "Rumah Rusak": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        }
+			      ]
+			    },
+			    "bencana.data_korban_dilaporkan": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Bencana",
+			          "ConceptualProperty": "% Data Korban Dilaporkan"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "% data korban dilaporkan": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "percentage data korban dilaporkan": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.617
+			          }
+			        },
+			        {
+			          "% information korban dilaporkan": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.617
+			          }
+			        },
+			        {
+			          "% fact korban dilaporkan": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.617
+			          }
+			        },
+			        {
+			          "% info korban dilaporkan": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.617
+			          }
+			        },
+			        {
+			          "% statistic korban dilaporkan": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.617
+			          }
+			        },
+			        {
+			          "pct data korban dilaporkan": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.599
+			          }
+			        },
+			        {
+			          "% document korban dilaporkan": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.599
+			          }
+			        },
+			        {
+			          "% figure korban dilaporkan": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.599
+			          }
+			        },
+			        {
+			          "% record korban dilaporkan": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.599
+			          }
+			        },
+			        {
+			          "Korban Dilaporkan": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        }
+			      ]
+			    },
+			    "bencana.korban_hilang": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Bencana",
+			          "ConceptualProperty": "Korban Hilang"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "korban hilang": {
+			            "State": "Generated"
+			          }
+			        }
+			      ]
+			    },
+			    "bencana.rumah_rusak_akibat_gempa": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Bencana",
+			          "ConceptualProperty": "Rumah Rusak Akibat Gempa"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "rumah rusak akibat gempa": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "Rumah Rusak": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        }
+			      ]
+			    },
+			    "bencana.meninggal_akibat_gempa": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Bencana",
+			          "ConceptualProperty": "Meninggal Akibat Gempa"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "meninggal akibat gempa": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "Meninggal": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        }
+			      ]
+			    },
+			    "bencana.kejadian_gempa_BNPB": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Bencana",
+			          "ConceptualProperty": "Kejadian Gempa (BNPB)"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "kejadian gempa (BNPB)": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "kejadian gempa": {
+			            "State": "Generated",
+			            "Weight": 0.75
+			          }
+			        },
+			        {
+			          "Gempa Berdampak": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        }
+			      ]
+			    },
+			    "gempa.wilayah_gempa": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Gempa",
+			          "ConceptualProperty": "Wilayah Gempa"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "wilayah gempa": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "Wilayah": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        }
+			      ]
+			    },
+			    "gempa": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Gempa"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "gempa": {
+			            "State": "Generated"
+			          }
+			        }
+			      ]
+			    },
+			    "gempa.ID_gempa": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Gempa",
+			          "ConceptualProperty": "ID Gempa"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "ID gempa": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "identification gempa": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.6
+			          }
+			        },
+			        {
+			          "identity gempa": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.6
+			          }
+			        },
+			        {
+			          "identifier gempa": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.6
+			          }
+			        },
+			        {
+			          "credential gempa": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.582
+			          }
+			        }
+			      ]
+			    },
+			    "gempa.tanggal": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Gempa",
+			          "ConceptualProperty": "Tanggal"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "tanggal": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "date": {
+			            "State": "Generated",
+			            "Weight": 0.7
+			          }
+			        }
+			      ],
+			      "SemanticType": "Time"
+			    },
+			    "gempa.jam": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Gempa",
+			          "ConceptualProperty": "Jam"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "jam": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "time": {
+			            "State": "Generated",
+			            "Weight": 0.7
+			          }
+			        },
+			        {
+			          "logjam": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.491
+			          }
+			        },
+			        {
+			          "roadblock": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.491
+			          }
+			        },
+			        {
+			          "tailback": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.491
+			          }
+			        },
+			        {
+			          "congestion": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.491
+			          }
+			        },
+			        {
+			          "blockage": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.491
+			          }
+			        },
+			        {
+			          "gridlock": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.476
+			          }
+			        },
+			        {
+			          "bottleneck": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.476
+			          }
+			        },
+			        {
+			          "queue": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.476
+			          }
+			        },
+			        {
+			          "predicament": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.466
+			          }
+			        },
+			        {
+			          "quandary": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.466
+			          }
+			        }
+			      ],
+			      "SemanticType": "Time"
+			    },
+			    "gempa.jam_kejadian": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Gempa",
+			          "ConceptualProperty": "Jam Kejadian"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "jam kejadian": {
+			            "State": "Generated"
+			          }
+			        }
+			      ]
+			    },
+			    "gempa.lintang": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Gempa",
+			          "ConceptualProperty": "Lintang"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "lintang": {
+			            "State": "Generated"
+			          }
+			        }
+			      ]
+			    },
+			    "gempa.bujur": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Gempa",
+			          "ConceptualProperty": "Bujur"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "bujur": {
+			            "State": "Generated"
+			          }
+			        }
+			      ]
+			    },
+			    "gempa.kedalaman": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Gempa",
+			          "ConceptualProperty": "Kedalaman (km)"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "kedalaman": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "kedalaman (km)": {
+			            "State": "Generated"
+			          }
+			        }
+			      ],
+			      "Units": [
+			        "kilometer",
+			        "km"
+			      ]
+			    },
+			    "gempa.magnitudo": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Gempa",
+			          "ConceptualProperty": "Magnitudo"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "magnitudo": {
+			            "State": "Generated"
+			          }
+			        }
+			      ]
+			    },
+			    "gempa.wilayah_BMKG": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Gempa",
+			          "ConceptualProperty": "Wilayah BMKG"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "wilayah BMKG": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "BMKG": {
+			            "State": "Generated",
+			            "Weight": 0.97
+			          }
+			        }
+			      ]
+			    },
+			    "gempa.ada_mekanisme_sesar": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Gempa",
+			          "ConceptualProperty": "Ada Mekanisme Sesar"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "ada mekanisme sesar": {
+			            "State": "Generated"
+			          }
+			        }
+			      ]
+			    },
+			    "gempa.kelas_kedalaman": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Gempa",
+			          "ConceptualProperty": "Kelas Kedalaman"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "kelas kedalaman": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "kela kedalaman": {
+			            "Type": "Noun",
+			            "State": "Generated",
+			            "Weight": 0.78
+			          }
+			        }
+			      ]
+			    },
+			    "gempa.urut_kedalaman": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Gempa",
+			          "ConceptualProperty": "Urut Kedalaman"
+			        }
+			      },
+			      "State": "Generated",
+			      "Visibility": {
+			        "Value": "Hidden"
+			      },
+			      "Terms": [
+			        {
+			          "urut kedalaman": {
+			            "State": "Generated"
+			          }
+			        }
+			      ]
+			    },
+			    "gempa.kelas_magnitudo": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Gempa",
+			          "ConceptualProperty": "Kelas Magnitudo"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "kelas magnitudo": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "kela magnitudo": {
+			            "Type": "Noun",
+			            "State": "Generated",
+			            "Weight": 0.78
+			          }
+			        }
+			      ]
+			    },
+			    "gempa.urut_magnitudo": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Gempa",
+			          "ConceptualProperty": "Urut Magnitudo"
+			        }
+			      },
+			      "State": "Generated",
+			      "Visibility": {
+			        "Value": "Hidden"
+			      },
+			      "Terms": [
+			        {
+			          "urut magnitudo": {
+			            "State": "Generated"
+			          }
+			        }
+			      ]
+			    },
+			    "gempa.pulau": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Gempa",
+			          "ConceptualProperty": "Pulau"
+			        }
+			      },
+			      "State": "Generated",
+			      "Visibility": {
+			        "Value": "Hidden"
+			      },
+			      "Terms": [
+			        {
+			          "pulau": {
+			            "State": "Generated"
+			          }
+			        }
+			      ]
+			    },
+			    "gempa.lintang_grid": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Gempa",
+			          "ConceptualProperty": "Lintang Grid"
+			        }
+			      },
+			      "State": "Generated",
+			      "Visibility": {
+			        "Value": "Hidden"
+			      },
+			      "Terms": [
+			        {
+			          "lintang grid": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "lintang gridiron": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.5
+			          }
+			        },
+			        {
+			          "lintang framework": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.5
+			          }
+			        },
+			        {
+			          "lintang network": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.485
+			          }
+			        },
+			        {
+			          "lintang lattice": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.485
+			          }
+			        },
+			        {
+			          "lintang net": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.485
+			          }
+			        },
+			        {
+			          "lintang web": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.485
+			          }
+			        },
+			        {
+			          "lintang grid-iron": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.485
+			          }
+			        },
+			        {
+			          "lintang grating": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.485
+			          }
+			        },
+			        {
+			          "lintang trellis": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.485
+			          }
+			        },
+			        {
+			          "lintang crisscross": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.485
+			          }
+			        }
+			      ]
+			    },
+			    "gempa.bujur_grid": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Gempa",
+			          "ConceptualProperty": "Bujur Grid"
+			        }
+			      },
+			      "State": "Generated",
+			      "Visibility": {
+			        "Value": "Hidden"
+			      },
+			      "Terms": [
+			        {
+			          "bujur grid": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "bujur gridiron": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.5
+			          }
+			        },
+			        {
+			          "bujur framework": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.5
+			          }
+			        },
+			        {
+			          "bujur network": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.485
+			          }
+			        },
+			        {
+			          "bujur lattice": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.485
+			          }
+			        },
+			        {
+			          "bujur net": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.485
+			          }
+			        },
+			        {
+			          "bujur web": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.485
+			          }
+			        },
+			        {
+			          "bujur grid-iron": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.485
+			          }
+			        },
+			        {
+			          "bujur grating": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.485
+			          }
+			        },
+			        {
+			          "bujur trellis": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.485
+			          }
+			        },
+			        {
+			          "bujur crisscross": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.485
+			          }
+			        }
+			      ]
+			    },
+			    "gempa.grid_key": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Gempa",
+			          "ConceptualProperty": "Grid Key"
+			        }
+			      },
+			      "State": "Generated",
+			      "Visibility": {
+			        "Value": "Hidden"
+			      },
+			      "Terms": [
+			        {
+			          "grid key": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "key": {
+			            "State": "Generated",
+			            "Weight": 0.97
+			          }
+			        },
+			        {
+			          "main": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.476
+			          }
+			        },
+			        {
+			          "basic": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.476
+			          }
+			        },
+			        {
+			          "fundamental": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.476
+			          }
+			        },
+			        {
+			          "central": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.476
+			          }
+			        },
+			        {
+			          "major": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.476
+			          }
+			        },
+			        {
+			          "keynote": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.476
+			          }
+			        },
+			        {
+			          "essential": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.476
+			          }
+			        },
+			        {
+			          "grid solution": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.475
+			          }
+			        },
+			        {
+			          "grid explanation": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.475
+			          }
+			        },
+			        {
+			          "grid basis": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.475
+			          }
+			        }
+			      ]
+			    },
+			    "gempa.magnitudo_ratarata": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Gempa",
+			          "ConceptualProperty": "Magnitudo Rata-rata"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "magnitudo rata-rata": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "magnitudo rata rata": {
+			            "State": "Generated",
+			            "Weight": 0.97
+			          }
+			        }
+			      ]
+			    },
+			    "gempa.kedalaman_ratarata": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Gempa",
+			          "ConceptualProperty": "Kedalaman Rata-rata (km)"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "kedalaman rata-rata": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "kedalaman rata-rata (km)": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "kedalaman rata rata": {
+			            "State": "Generated",
+			            "Weight": 0.97
+			          }
+			        },
+			        {
+			          "kedalaman rata rata (km)": {
+			            "State": "Generated",
+			            "Weight": 0.97
+			          }
+			        }
+			      ],
+			      "Units": [
+			        "kilometer",
+			        "km"
+			      ]
+			    },
+			    "gempa.gempa_dangkal": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Gempa",
+			          "ConceptualProperty": "% Gempa Dangkal"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "% gempa dangkal": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "percentage gempa dangkal": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.609
+			          }
+			        },
+			        {
+			          "pct gempa dangkal": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.591
+			          }
+			        }
+			      ]
+			    },
+			    "gempa.gempa_per_hari": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Gempa",
+			          "ConceptualProperty": "Gempa per Hari"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "gempa per hari": {
+			            "State": "Generated"
+			          }
+			        }
+			      ]
+			    },
+			    "gempa.bujur_episenter": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Gempa",
+			          "ConceptualProperty": "Bujur Episenter"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "bujur episenter": {
+			            "State": "Generated"
+			          }
+			        }
+			      ]
+			    },
+			    "gempa.kedalaman_episenter": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Gempa",
+			          "ConceptualProperty": "Kedalaman Episenter (km)"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "kedalaman episenter": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "kedalaman episenter (km)": {
+			            "State": "Generated"
+			          }
+			        }
+			      ],
+			      "Units": [
+			        "kilometer",
+			        "km"
+			      ]
+			    },
+			    "gempa.tanggal_kejadian_terakhir": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Gempa",
+			          "ConceptualProperty": "Tanggal Kejadian Terakhir"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "tanggal kejadian terakhir": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "date": {
+			            "State": "Generated",
+			            "Weight": 0.7
+			          }
+			        }
+			      ],
+			      "SemanticType": "Time"
+			    },
+			    "gempa.lintang_episenter": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Gempa",
+			          "ConceptualProperty": "Lintang Episenter"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "lintang episenter": {
+			            "State": "Generated"
+			          }
+			        }
+			      ]
+			    },
+			    "gempa.bujur_grid_titik": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Gempa",
+			          "ConceptualProperty": "Bujur Grid Titik"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "bujur grid titik": {
+			            "State": "Generated"
+			          }
+			        }
+			      ]
+			    },
+			    "gempa.lintang_grid_titik": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Gempa",
+			          "ConceptualProperty": "Lintang Grid Titik"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "lintang grid titik": {
+			            "State": "Generated"
+			          }
+			        }
+			      ]
+			    },
+			    "gempa.intensitas_kepadatan": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Gempa",
+			          "ConceptualProperty": "Intensitas Kepadatan"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "intensitas kepadatan": {
+			            "State": "Generated"
+			          }
+			        }
+			      ]
+			    },
+			    "bencana": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Bencana"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "bencana": {
+			            "State": "Generated"
+			          }
+			        }
+			      ]
+			    },
+			    "bencana.ID_kejadian": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Bencana",
+			          "ConceptualProperty": "ID Kejadian"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "ID kejadian": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "identification kejadian": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.6
+			          }
+			        },
+			        {
+			          "identity kejadian": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.6
+			          }
+			        },
+			        {
+			          "identifier kejadian": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.6
+			          }
+			        },
+			        {
+			          "credential kejadian": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.582
+			          }
+			        }
+			      ]
+			    },
+			    "bencana.kode_kab_kota": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Bencana",
+			          "ConceptualProperty": "Kode Kab/Kota"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "kode kab/kota": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "kode kab": {
+			            "State": "Generated",
+			            "Weight": 0.97
+			          }
+			        },
+			        {
+			          "kode kab kota": {
+			            "State": "Generated",
+			            "Weight": 0.97
+			          }
+			        },
+			        {
+			          "kota": {
+			            "State": "Generated",
+			            "Weight": 0.97
+			          }
+			        }
+			      ]
+			    },
+			    "bencana.tanggal": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Bencana",
+			          "ConceptualProperty": "Tanggal"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "tanggal": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "date": {
+			            "State": "Generated",
+			            "Weight": 0.7
+			          }
+			        }
+			      ],
+			      "SemanticType": "Time"
+			    },
+			    "bencana.jenis_bencana": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Bencana",
+			          "ConceptualProperty": "Jenis Bencana"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "jenis bencana": {
+			            "State": "Generated"
+			          }
+			        }
+			      ]
+			    },
+			    "bencana.kelompok_bencana": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Bencana",
+			          "ConceptualProperty": "Kelompok Bencana"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "kelompok bencana": {
+			            "State": "Generated"
+			          }
+			        }
+			      ]
+			    },
+			    "bencana.urut_kelompok": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Bencana",
+			          "ConceptualProperty": "Urut Kelompok"
+			        }
+			      },
+			      "State": "Generated",
+			      "Visibility": {
+			        "Value": "Hidden"
+			      },
+			      "Terms": [
+			        {
+			          "urut kelompok": {
+			            "State": "Generated"
+			          }
+			        }
+			      ]
+			    },
+			    "bencana.kabupaten_kota": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Bencana",
+			          "ConceptualProperty": "Kabupaten/Kota"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "kabupaten/kota": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "kabupaten": {
+			            "State": "Generated",
+			            "Weight": 0.97
+			          }
+			        },
+			        {
+			          "kabupaten kota": {
+			            "State": "Generated",
+			            "Weight": 0.97
+			          }
+			        },
+			        {
+			          "kota": {
+			            "State": "Generated",
+			            "Weight": 0.97
+			          }
+			        }
+			      ]
+			    },
+			    "bencana.provinsi_key": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Bencana",
+			          "ConceptualProperty": "Provinsi Key"
+			        }
+			      },
+			      "State": "Generated",
+			      "Visibility": {
+			        "Value": "Hidden"
+			      },
+			      "Terms": [
+			        {
+			          "provinsi key": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "provinsi solution": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.475
+			          }
+			        },
+			        {
+			          "provinsi explanation": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.475
+			          }
+			        },
+			        {
+			          "provinsi basis": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.475
+			          }
+			        },
+			        {
+			          "provinsi recipe": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.475
+			          }
+			        },
+			        {
+			          "provinsi interpretation": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.475
+			          }
+			        },
+			        {
+			          "provinsi resolution": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.475
+			          }
+			        },
+			        {
+			          "provinsi answer": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.461
+			          }
+			        },
+			        {
+			          "provinsi mean": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.461
+			          }
+			        },
+			        {
+			          "provinsi secret": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.461
+			          }
+			        },
+			        {
+			          "provinsi source": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.461
+			          }
+			        }
+			      ]
+			    },
+			    "bencana.penyebab": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Bencana",
+			          "ConceptualProperty": "Penyebab"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "penyebab": {
+			            "State": "Generated"
+			          }
+			        }
+			      ]
+			    },
+			    "bencana.status_data_korban": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Bencana",
+			          "ConceptualProperty": "Status Data Korban"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "status data korban": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "category data korban": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.609
+			          }
+			        },
+			        {
+			          "importance data korban": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.609
+			          }
+			        },
+			        {
+			          "prestige data korban": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.609
+			          }
+			        },
+			        {
+			          "prominence data korban": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.609
+			          }
+			        },
+			        {
+			          "status information korban": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.609
+			          }
+			        },
+			        {
+			          "status fact korban": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.609
+			          }
+			        },
+			        {
+			          "status info korban": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.609
+			          }
+			        },
+			        {
+			          "status statistic korban": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.609
+			          }
+			        },
+			        {
+			          "condition data korban": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.591
+			          }
+			        },
+			        {
+			          "class data korban": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.591
+			          }
+			        }
+			      ]
+			    },
+			    "bencana.meninggal": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Bencana",
+			          "ConceptualProperty": "Meninggal"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "meninggal": {
+			            "State": "Generated"
+			          }
+			        }
+			      ]
+			    },
+			    "bencana.hilang": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Bencana",
+			          "ConceptualProperty": "Hilang"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "hilang": {
+			            "State": "Generated"
+			          }
+			        }
+			      ]
+			    },
+			    "bencana.lukaluka": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Bencana",
+			          "ConceptualProperty": "Luka-luka"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "luka-luka": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "luka luka": {
+			            "State": "Generated",
+			            "Weight": 0.97
+			          }
+			        },
+			        {
+			          "luka": {
+			            "State": "Generated",
+			            "Weight": 0.97
+			          }
+			        }
+			      ]
+			    },
+			    "bencana.rumah_rusak": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Bencana",
+			          "ConceptualProperty": "Rumah Rusak"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "rumah rusak": {
+			            "State": "Generated"
+			          }
+			        }
+			      ]
+			    },
+			    "bencana.rumah_terendam": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Bencana",
+			          "ConceptualProperty": "Rumah Terendam"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "rumah terendam": {
+			            "State": "Generated"
+			          }
+			        }
+			      ]
+			    },
+			    "bencana.fasilitas_rusak": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Bencana",
+			          "ConceptualProperty": "Fasilitas Rusak"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "fasilitas rusak": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "fasilita rusak": {
+			            "Type": "Noun",
+			            "State": "Generated",
+			            "Weight": 0.78
+			          }
+			        }
+			      ]
+			    },
+			    "bencana.korban_lukaluka": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Bencana",
+			          "ConceptualProperty": "Korban Luka-luka"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "korban luka-luka": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "korban luka luka": {
+			            "State": "Generated",
+			            "Weight": 0.97
+			          }
+			        }
+			      ]
+			    },
+			    "bencana.total_rumah_terendam": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Bencana",
+			          "ConceptualProperty": "Total Rumah Terendam"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "total rumah terendam": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "aggregate rumah terendam": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.591
+			          }
+			        },
+			        {
+			          "overall rumah terendam": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.591
+			          }
+			        }
+			      ]
+			    },
+			    "bencana.total_fasilitas_rusak": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Bencana",
+			          "ConceptualProperty": "Total Fasilitas Rusak"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "total fasilitas rusak": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "aggregate fasilita rusak": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.591
+			          }
+			        },
+			        {
+			          "overall fasilita rusak": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.591
+			          }
+			        }
+			      ]
+			    },
+			    "bencana.korban_jiwa_meninggal__hilang": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Bencana",
+			          "ConceptualProperty": "Korban Jiwa (Meninggal + Hilang)"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "korban jiwa (meninggal + hilang)": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "korban jiwa": {
+			            "State": "Generated",
+			            "Weight": 0.75
+			          }
+			        }
+			      ]
+			    },
+			    "bencana.nama_provinsi": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Bencana",
+			          "ConceptualProperty": "Nama Provinsi"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "nama provinsi": {
+			            "State": "Generated"
+			          }
+			        }
+			      ]
+			    },
+			    "bencana.bujur_provinsi": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Bencana",
+			          "ConceptualProperty": "Bujur Provinsi"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "bujur provinsi": {
+			            "State": "Generated"
+			          }
+			        }
+			      ]
+			    },
+			    "bencana.lintang_provinsi": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Bencana",
+			          "ConceptualProperty": "Lintang Provinsi"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "lintang provinsi": {
+			            "State": "Generated"
+			          }
+			        }
+			      ]
+			    },
+			    "bencana.bujur_provinsi_gempa": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Bencana",
+			          "ConceptualProperty": "Bujur Provinsi (Gempa)"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "bujur provinsi (gempa)": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "bujur provinsi": {
+			            "State": "Generated",
+			            "Weight": 0.75
+			          }
+			        }
+			      ]
+			    },
+			    "bencana.lintang_provinsi_gempa": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Bencana",
+			          "ConceptualProperty": "Lintang Provinsi (Gempa)"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "lintang provinsi (gempa)": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "lintang provinsi": {
+			            "State": "Generated",
+			            "Weight": 0.75
+			          }
+			        }
+			      ]
+			    },
+			    "dim_provinsi": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Dim_Provinsi"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "dim provinsi": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "Dim_Provinsi": {
+			            "Type": "Noun",
+			            "State": "Generated",
+			            "Weight": 0.99
+			          }
+			        }
+			      ]
+			    },
+			    "dim_provinsi.kode_BPS": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Dim_Provinsi",
+			          "ConceptualProperty": "Kode BPS"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "kode BPS": {
+			            "State": "Generated"
+			          }
+			        }
+			      ]
+			    },
+			    "dim_provinsi.provinsi_key": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Dim_Provinsi",
+			          "ConceptualProperty": "Provinsi Key"
+			        }
+			      },
+			      "State": "Generated",
+			      "Visibility": {
+			        "Value": "Hidden"
+			      },
+			      "Terms": [
+			        {
+			          "provinsi key": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "provinsi solution": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.475
+			          }
+			        },
+			        {
+			          "provinsi explanation": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.475
+			          }
+			        },
+			        {
+			          "provinsi basis": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.475
+			          }
+			        },
+			        {
+			          "provinsi recipe": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.475
+			          }
+			        },
+			        {
+			          "provinsi interpretation": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.475
+			          }
+			        },
+			        {
+			          "provinsi resolution": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.475
+			          }
+			        },
+			        {
+			          "provinsi answer": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.461
+			          }
+			        },
+			        {
+			          "provinsi mean": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.461
+			          }
+			        },
+			        {
+			          "provinsi secret": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.461
+			          }
+			        },
+			        {
+			          "provinsi source": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.461
+			          }
+			        }
+			      ]
+			    },
+			    "dim_provinsi.provinsi": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Dim_Provinsi",
+			          "ConceptualProperty": "Provinsi"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "provinsi": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "state or province": {
+			            "State": "Generated",
+			            "Weight": 0.7
+			          }
+			        }
+			      ],
+			      "SemanticType": "Location"
+			    },
+			    "dim_provinsi.ibu_kota": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Dim_Provinsi",
+			          "ConceptualProperty": "Ibu Kota"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "ibu kota": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "city": {
+			            "State": "Generated",
+			            "Weight": 0.7
+			          }
+			        }
+			      ],
+			      "SemanticType": "Location"
+			    },
+			    "dim_provinsi.pulau": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Dim_Provinsi",
+			          "ConceptualProperty": "Pulau"
+			        }
+			      },
+			      "State": "Generated",
+			      "Visibility": {
+			        "Value": "Hidden"
+			      },
+			      "Terms": [
+			        {
+			          "pulau": {
+			            "State": "Generated"
+			          }
+			        }
+			      ]
+			    },
+			    "dim_provinsi.lintang": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Dim_Provinsi",
+			          "ConceptualProperty": "Lintang"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "lintang": {
+			            "State": "Generated"
+			          }
+			        }
+			      ]
+			    },
+			    "dim_provinsi.bujur": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Dim_Provinsi",
+			          "ConceptualProperty": "Bujur"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "bujur": {
+			            "State": "Generated"
+			          }
+			        }
+			      ]
+			    },
+			    "dim_pulau": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Dim_Pulau"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "dim pulau": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "Dim_Pulau": {
+			            "Type": "Noun",
+			            "State": "Generated",
+			            "Weight": 0.99
+			          }
+			        }
+			      ]
+			    },
+			    "dim_pulau.pulau": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Dim_Pulau",
+			          "ConceptualProperty": "Pulau"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "pulau": {
+			            "State": "Generated"
+			          }
+			        }
+			      ]
+			    },
+			    "dim_pulau.urut_pulau": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Dim_Pulau",
+			          "ConceptualProperty": "Urut Pulau"
+			        }
+			      },
+			      "State": "Generated",
+			      "Visibility": {
+			        "Value": "Hidden"
+			      },
+			      "Terms": [
+			        {
+			          "urut pulau": {
+			            "State": "Generated"
+			          }
+			        }
+			      ]
+			    },
+			    "dim_tanggal": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Dim_Tanggal"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "dim tanggal": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "Dim_Tanggal": {
+			            "Type": "Noun",
+			            "State": "Generated",
+			            "Weight": 0.99
+			          }
+			        }
+			      ]
+			    },
+			    "dim_tanggal.tanggal": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Dim_Tanggal",
+			          "ConceptualProperty": "Tanggal"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "tanggal": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "date": {
+			            "State": "Generated",
+			            "Weight": 0.7
+			          }
+			        }
+			      ],
+			      "SemanticType": "Time"
+			    },
+			    "dim_tanggal.tahun": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Dim_Tanggal",
+			          "ConceptualProperty": "Tahun"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "tahun": {
+			            "State": "Generated"
+			          }
+			        }
+			      ]
+			    },
+			    "dim_tanggal.bulan_no": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Dim_Tanggal",
+			          "ConceptualProperty": "Bulan No"
+			        }
+			      },
+			      "State": "Generated",
+			      "Visibility": {
+			        "Value": "Hidden"
+			      },
+			      "Terms": [
+			        {
+			          "bulan no": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "bulan number": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.727
+			          }
+			        }
+			      ]
+			    },
+			    "dim_tanggal.bulan": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Dim_Tanggal",
+			          "ConceptualProperty": "Bulan"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "bulan": {
+			            "State": "Generated"
+			          }
+			        }
+			      ]
+			    },
+			    "dim_tanggal.kuartal": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Dim_Tanggal",
+			          "ConceptualProperty": "Kuartal"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "kuartal": {
+			            "State": "Generated"
+			          }
+			        }
+			      ]
+			    },
+			    "dim_tanggal.tahunbulan": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Dim_Tanggal",
+			          "ConceptualProperty": "Tahun-Bulan"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "tahun-bulan": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "tahun bulan": {
+			            "State": "Generated",
+			            "Weight": 0.97
+			          }
+			        }
+			      ]
+			    }
+			  },
+			  "Relationships": {
+			    "dim_provinsi_has_dim_pulau": {
+			      "Binding": {
+			        "ConceptualEntity": "Dim_Provinsi"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "dim_provinsi": {
+			          "Target": {
+			            "Entity": "dim_provinsi"
+			          }
+			        },
+			        "dim_pulau": {
+			          "Target": {
+			            "Entity": "dim_pulau"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "dim_provinsi"
+			            },
+			            "Object": {
+			              "Role": "dim_pulau"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "dim_provinsis_have_dim_pulaus"
+			        },
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "dim_pulau"
+			            },
+			            "Object": {
+			              "Role": "dim_provinsi"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "dim_pulaus_have_dim_provinsis"
+			        }
+			      ]
+			    },
+			    "bencana_has_dim_provinsi": {
+			      "Binding": {
+			        "ConceptualEntity": "Bencana"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "bencana": {
+			          "Target": {
+			            "Entity": "bencana"
+			          }
+			        },
+			        "dim_provinsi": {
+			          "Target": {
+			            "Entity": "dim_provinsi"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "bencana"
+			            },
+			            "Object": {
+			              "Role": "dim_provinsi"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "bencanas_have_dim_provinsis"
+			        },
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "dim_provinsi"
+			            },
+			            "Object": {
+			              "Role": "bencana"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "dim_provinsis_have_bencanas"
+			        }
+			      ]
+			    },
+			    "bencana_has_dim_tanggal": {
+			      "Binding": {
+			        "ConceptualEntity": "Bencana"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "bencana": {
+			          "Target": {
+			            "Entity": "bencana"
+			          }
+			        },
+			        "dim_tanggal": {
+			          "Target": {
+			            "Entity": "dim_tanggal"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "bencana"
+			            },
+			            "Object": {
+			              "Role": "dim_tanggal"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "bencanas_have_dim_tanggals"
+			        },
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "dim_tanggal"
+			            },
+			            "Object": {
+			              "Role": "bencana"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "dim_tanggals_have_bencanas"
+			        }
+			      ]
+			    },
+			    "gempa_has_dim_pulau": {
+			      "Binding": {
+			        "ConceptualEntity": "Gempa"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "gempa": {
+			          "Target": {
+			            "Entity": "gempa"
+			          }
+			        },
+			        "dim_pulau": {
+			          "Target": {
+			            "Entity": "dim_pulau"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "gempa"
+			            },
+			            "Object": {
+			              "Role": "dim_pulau"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "gempas_have_dim_pulaus"
+			        },
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "dim_pulau"
+			            },
+			            "Object": {
+			              "Role": "gempa"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "dim_pulaus_have_gempas"
+			        }
+			      ]
+			    },
+			    "gempa_has_dim_tanggal": {
+			      "Binding": {
+			        "ConceptualEntity": "Gempa"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "gempa": {
+			          "Target": {
+			            "Entity": "gempa"
+			          }
+			        },
+			        "dim_tanggal": {
+			          "Target": {
+			            "Entity": "dim_tanggal"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "gempa"
+			            },
+			            "Object": {
+			              "Role": "dim_tanggal"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "gempas_have_dim_tanggals"
+			        },
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "dim_tanggal"
+			            },
+			            "Object": {
+			              "Role": "gempa"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "dim_tanggals_have_gempas"
+			        }
+			      ]
+			    },
+			    "dim_tanggal_has_tahunbulan": {
+			      "Binding": {
+			        "ConceptualEntity": "Dim_Tanggal"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "dim_tanggal": {
+			          "Target": {
+			            "Entity": "dim_tanggal"
+			          }
+			        },
+			        "dim_tanggal.tahunbulan": {
+			          "Target": {
+			            "Entity": "dim_tanggal.tahunbulan"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "dim_tanggal"
+			            },
+			            "Object": {
+			              "Role": "dim_tanggal.tahunbulan"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "dim_tanggals_have_tahunbulans"
+			        }
+			      ]
+			    },
+			    "dim_tanggal_has_kuartal": {
+			      "Binding": {
+			        "ConceptualEntity": "Dim_Tanggal"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "dim_tanggal": {
+			          "Target": {
+			            "Entity": "dim_tanggal"
+			          }
+			        },
+			        "dim_tanggal.kuartal": {
+			          "Target": {
+			            "Entity": "dim_tanggal.kuartal"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "dim_tanggal"
+			            },
+			            "Object": {
+			              "Role": "dim_tanggal.kuartal"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "dim_tanggals_have_kuartals"
+			        }
+			      ]
+			    },
+			    "dim_tanggal_has_bulan": {
+			      "Binding": {
+			        "ConceptualEntity": "Dim_Tanggal"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "dim_tanggal": {
+			          "Target": {
+			            "Entity": "dim_tanggal"
+			          }
+			        },
+			        "dim_tanggal.bulan": {
+			          "Target": {
+			            "Entity": "dim_tanggal.bulan"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "dim_tanggal"
+			            },
+			            "Object": {
+			              "Role": "dim_tanggal.bulan"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "dim_tanggals_have_bulans"
+			        }
+			      ]
+			    },
+			    "dim_tanggal_has_tahun": {
+			      "Binding": {
+			        "ConceptualEntity": "Dim_Tanggal"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "dim_tanggal": {
+			          "Target": {
+			            "Entity": "dim_tanggal"
+			          }
+			        },
+			        "dim_tanggal.tahun": {
+			          "Target": {
+			            "Entity": "dim_tanggal.tahun"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "dim_tanggal"
+			            },
+			            "Object": {
+			              "Role": "dim_tanggal.tahun"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "dim_tanggals_have_tahuns"
+			        }
+			      ]
+			    },
+			    "dim_tanggal_has_tanggal": {
+			      "Binding": {
+			        "ConceptualEntity": "Dim_Tanggal"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "dim_tanggal": {
+			          "Target": {
+			            "Entity": "dim_tanggal"
+			          }
+			        },
+			        "dim_tanggal.tanggal": {
+			          "Target": {
+			            "Entity": "dim_tanggal.tanggal"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "dim_tanggal"
+			            },
+			            "Object": {
+			              "Role": "dim_tanggal.tanggal"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "dim_tanggals_have_tanggals"
+			        }
+			      ]
+			    },
+			    "dim_pulau_has_pulau": {
+			      "Binding": {
+			        "ConceptualEntity": "Dim_Pulau"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "dim_pulau": {
+			          "Target": {
+			            "Entity": "dim_pulau"
+			          }
+			        },
+			        "dim_pulau.pulau": {
+			          "Target": {
+			            "Entity": "dim_pulau.pulau"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "dim_pulau"
+			            },
+			            "Object": {
+			              "Role": "dim_pulau.pulau"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "dim_pulaus_have_pulaus"
+			        }
+			      ]
+			    },
+			    "dim_provinsi_has_bujur": {
+			      "Binding": {
+			        "ConceptualEntity": "Dim_Provinsi"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "dim_provinsi": {
+			          "Target": {
+			            "Entity": "dim_provinsi"
+			          }
+			        },
+			        "dim_provinsi.bujur": {
+			          "Target": {
+			            "Entity": "dim_provinsi.bujur"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "dim_provinsi"
+			            },
+			            "Object": {
+			              "Role": "dim_provinsi.bujur"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "dim_provinsis_have_bujurs"
+			        }
+			      ]
+			    },
+			    "dim_provinsi_has_lintang": {
+			      "Binding": {
+			        "ConceptualEntity": "Dim_Provinsi"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "dim_provinsi": {
+			          "Target": {
+			            "Entity": "dim_provinsi"
+			          }
+			        },
+			        "dim_provinsi.lintang": {
+			          "Target": {
+			            "Entity": "dim_provinsi.lintang"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "dim_provinsi"
+			            },
+			            "Object": {
+			              "Role": "dim_provinsi.lintang"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "dim_provinsis_have_lintangs"
+			        }
+			      ]
+			    },
+			    "dim_provinsi_has_ibu_kota": {
+			      "Binding": {
+			        "ConceptualEntity": "Dim_Provinsi"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "dim_provinsi": {
+			          "Target": {
+			            "Entity": "dim_provinsi"
+			          }
+			        },
+			        "dim_provinsi.ibu_kota": {
+			          "Target": {
+			            "Entity": "dim_provinsi.ibu_kota"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "dim_provinsi"
+			            },
+			            "Object": {
+			              "Role": "dim_provinsi.ibu_kota"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "dim_provinsis_have_ibu_kota"
+			        }
+			      ]
+			    },
+			    "dim_provinsi_has_provinsi": {
+			      "Binding": {
+			        "ConceptualEntity": "Dim_Provinsi"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "dim_provinsi": {
+			          "Target": {
+			            "Entity": "dim_provinsi"
+			          }
+			        },
+			        "dim_provinsi.provinsi": {
+			          "Target": {
+			            "Entity": "dim_provinsi.provinsi"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "dim_provinsi"
+			            },
+			            "Object": {
+			              "Role": "dim_provinsi.provinsi"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "dim_provinsis_have_provinsis"
+			        }
+			      ]
+			    },
+			    "dim_provinsi_has_kode_BPS": {
+			      "Binding": {
+			        "ConceptualEntity": "Dim_Provinsi"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "dim_provinsi": {
+			          "Target": {
+			            "Entity": "dim_provinsi"
+			          }
+			        },
+			        "dim_provinsi.kode_BPS": {
+			          "Target": {
+			            "Entity": "dim_provinsi.kode_BPS"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "dim_provinsi"
+			            },
+			            "Object": {
+			              "Role": "dim_provinsi.kode_BPS"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "dim_provinsis_have_kode_BPS"
+			        }
+			      ]
+			    },
+			    "dim_provinsi_has_bencana_lintang_provinsi_gempa": {
+			      "Binding": {
+			        "ConceptualEntity": "Dim_Provinsi"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "dim_provinsi": {
+			          "Target": {
+			            "Entity": "dim_provinsi"
+			          }
+			        },
+			        "bencana.lintang_provinsi_gempa": {
+			          "Target": {
+			            "Entity": "bencana.lintang_provinsi_gempa"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "dim_provinsi"
+			            },
+			            "Object": {
+			              "Role": "bencana.lintang_provinsi_gempa"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "dim_provinsis_have_lintang_provinsi_gempa"
+			        }
+			      ]
+			    },
+			    "bencana_has_lintang_provinsi_gempa": {
+			      "Binding": {
+			        "ConceptualEntity": "Bencana"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "bencana": {
+			          "Target": {
+			            "Entity": "bencana"
+			          }
+			        },
+			        "bencana.lintang_provinsi_gempa": {
+			          "Target": {
+			            "Entity": "bencana.lintang_provinsi_gempa"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "bencana"
+			            },
+			            "Object": {
+			              "Role": "bencana.lintang_provinsi_gempa"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "bencanas_have_lintang_provinsi_gempa"
+			        }
+			      ]
+			    },
+			    "dim_provinsi_has_bencana_bujur_provinsi_gempa": {
+			      "Binding": {
+			        "ConceptualEntity": "Dim_Provinsi"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "dim_provinsi": {
+			          "Target": {
+			            "Entity": "dim_provinsi"
+			          }
+			        },
+			        "bencana.bujur_provinsi_gempa": {
+			          "Target": {
+			            "Entity": "bencana.bujur_provinsi_gempa"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "dim_provinsi"
+			            },
+			            "Object": {
+			              "Role": "bencana.bujur_provinsi_gempa"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "dim_provinsis_have_bujur_provinsi_gempa"
+			        }
+			      ]
+			    },
+			    "bencana_has_bujur_provinsi_gempa": {
+			      "Binding": {
+			        "ConceptualEntity": "Bencana"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "bencana": {
+			          "Target": {
+			            "Entity": "bencana"
+			          }
+			        },
+			        "bencana.bujur_provinsi_gempa": {
+			          "Target": {
+			            "Entity": "bencana.bujur_provinsi_gempa"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "bencana"
+			            },
+			            "Object": {
+			              "Role": "bencana.bujur_provinsi_gempa"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "bencanas_have_bujur_provinsi_gempa"
+			        }
+			      ]
+			    },
+			    "dim_provinsi_has_bencana_lintang_provinsi": {
+			      "Binding": {
+			        "ConceptualEntity": "Dim_Provinsi"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "dim_provinsi": {
+			          "Target": {
+			            "Entity": "dim_provinsi"
+			          }
+			        },
+			        "bencana.lintang_provinsi": {
+			          "Target": {
+			            "Entity": "bencana.lintang_provinsi"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "dim_provinsi"
+			            },
+			            "Object": {
+			              "Role": "bencana.lintang_provinsi"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "dim_provinsis_have_lintang_provinsi"
+			        }
+			      ]
+			    },
+			    "bencana_has_lintang_provinsi": {
+			      "Binding": {
+			        "ConceptualEntity": "Bencana"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "bencana": {
+			          "Target": {
+			            "Entity": "bencana"
+			          }
+			        },
+			        "bencana.lintang_provinsi": {
+			          "Target": {
+			            "Entity": "bencana.lintang_provinsi"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "bencana"
+			            },
+			            "Object": {
+			              "Role": "bencana.lintang_provinsi"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "bencanas_have_lintang_provinsi"
+			        }
+			      ]
+			    },
+			    "dim_provinsi_has_bencana_bujur_provinsi": {
+			      "Binding": {
+			        "ConceptualEntity": "Dim_Provinsi"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "dim_provinsi": {
+			          "Target": {
+			            "Entity": "dim_provinsi"
+			          }
+			        },
+			        "bencana.bujur_provinsi": {
+			          "Target": {
+			            "Entity": "bencana.bujur_provinsi"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "dim_provinsi"
+			            },
+			            "Object": {
+			              "Role": "bencana.bujur_provinsi"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "dim_provinsis_have_bujur_provinsi"
+			        }
+			      ]
+			    },
+			    "bencana_has_bujur_provinsi": {
+			      "Binding": {
+			        "ConceptualEntity": "Bencana"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "bencana": {
+			          "Target": {
+			            "Entity": "bencana"
+			          }
+			        },
+			        "bencana.bujur_provinsi": {
+			          "Target": {
+			            "Entity": "bencana.bujur_provinsi"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "bencana"
+			            },
+			            "Object": {
+			              "Role": "bencana.bujur_provinsi"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "bencanas_have_bujur_provinsi"
+			        }
+			      ]
+			    },
+			    "dim_provinsi_has_bencana_nama_provinsi": {
+			      "Binding": {
+			        "ConceptualEntity": "Dim_Provinsi"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "dim_provinsi": {
+			          "Target": {
+			            "Entity": "dim_provinsi"
+			          }
+			        },
+			        "bencana.nama_provinsi": {
+			          "Target": {
+			            "Entity": "bencana.nama_provinsi"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "dim_provinsi"
+			            },
+			            "Object": {
+			              "Role": "bencana.nama_provinsi"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "dim_provinsis_have_nama_provinsi"
+			        }
+			      ]
+			    },
+			    "bencana_has_korban_jiwa_meninggal__hilang": {
+			      "Binding": {
+			        "ConceptualEntity": "Bencana"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "bencana": {
+			          "Target": {
+			            "Entity": "bencana"
+			          }
+			        },
+			        "bencana.korban_jiwa_meninggal__hilang": {
+			          "Target": {
+			            "Entity": "bencana.korban_jiwa_meninggal__hilang"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "bencana"
+			            },
+			            "Object": {
+			              "Role": "bencana.korban_jiwa_meninggal__hilang"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "bencanas_have_korban_jiwa_meninggal__hilang"
+			        }
+			      ]
+			    },
+			    "bencana_has_total_fasilitas_rusak": {
+			      "Binding": {
+			        "ConceptualEntity": "Bencana"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "bencana": {
+			          "Target": {
+			            "Entity": "bencana"
+			          }
+			        },
+			        "bencana.total_fasilitas_rusak": {
+			          "Target": {
+			            "Entity": "bencana.total_fasilitas_rusak"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "bencana"
+			            },
+			            "Object": {
+			              "Role": "bencana.total_fasilitas_rusak"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "bencanas_have_total_fasilitas_rusak"
+			        }
+			      ]
+			    },
+			    "bencana_has_total_rumah_terendam": {
+			      "Binding": {
+			        "ConceptualEntity": "Bencana"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "bencana": {
+			          "Target": {
+			            "Entity": "bencana"
+			          }
+			        },
+			        "bencana.total_rumah_terendam": {
+			          "Target": {
+			            "Entity": "bencana.total_rumah_terendam"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "bencana"
+			            },
+			            "Object": {
+			              "Role": "bencana.total_rumah_terendam"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "bencanas_have_total_rumah_terendam"
+			        }
+			      ]
+			    },
+			    "bencana_has_korban_lukaluka": {
+			      "Binding": {
+			        "ConceptualEntity": "Bencana"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "bencana": {
+			          "Target": {
+			            "Entity": "bencana"
+			          }
+			        },
+			        "bencana.korban_lukaluka": {
+			          "Target": {
+			            "Entity": "bencana.korban_lukaluka"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "bencana"
+			            },
+			            "Object": {
+			              "Role": "bencana.korban_lukaluka"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "bencanas_have_korban_lukaluka"
+			        }
+			      ]
+			    },
+			    "bencana_has_fasilitas_rusak": {
+			      "Binding": {
+			        "ConceptualEntity": "Bencana"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "bencana": {
+			          "Target": {
+			            "Entity": "bencana"
+			          }
+			        },
+			        "bencana.fasilitas_rusak": {
+			          "Target": {
+			            "Entity": "bencana.fasilitas_rusak"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "bencana"
+			            },
+			            "Object": {
+			              "Role": "bencana.fasilitas_rusak"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "bencanas_have_fasilitas_rusaks"
+			        }
+			      ]
+			    },
+			    "bencana_has_rumah_terendam": {
+			      "Binding": {
+			        "ConceptualEntity": "Bencana"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "bencana": {
+			          "Target": {
+			            "Entity": "bencana"
+			          }
+			        },
+			        "bencana.rumah_terendam": {
+			          "Target": {
+			            "Entity": "bencana.rumah_terendam"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "bencana"
+			            },
+			            "Object": {
+			              "Role": "bencana.rumah_terendam"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "bencanas_have_rumah_terendams"
+			        }
+			      ]
+			    },
+			    "bencana_has_rumah_rusak": {
+			      "Binding": {
+			        "ConceptualEntity": "Bencana"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "bencana": {
+			          "Target": {
+			            "Entity": "bencana"
+			          }
+			        },
+			        "bencana.rumah_rusak": {
+			          "Target": {
+			            "Entity": "bencana.rumah_rusak"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "bencana"
+			            },
+			            "Object": {
+			              "Role": "bencana.rumah_rusak"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "bencanas_have_rumah_rusaks"
+			        }
+			      ]
+			    },
+			    "bencana_has_lukaluka": {
+			      "Binding": {
+			        "ConceptualEntity": "Bencana"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "bencana": {
+			          "Target": {
+			            "Entity": "bencana"
+			          }
+			        },
+			        "bencana.lukaluka": {
+			          "Target": {
+			            "Entity": "bencana.lukaluka"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "bencana"
+			            },
+			            "Object": {
+			              "Role": "bencana.lukaluka"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "bencanas_have_lukalukas"
+			        }
+			      ]
+			    },
+			    "bencana_has_hilang": {
+			      "Binding": {
+			        "ConceptualEntity": "Bencana"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "bencana": {
+			          "Target": {
+			            "Entity": "bencana"
+			          }
+			        },
+			        "bencana.hilang": {
+			          "Target": {
+			            "Entity": "bencana.hilang"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "bencana"
+			            },
+			            "Object": {
+			              "Role": "bencana.hilang"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "bencanas_have_hilangs"
+			        }
+			      ]
+			    },
+			    "bencana_has_meninggal": {
+			      "Binding": {
+			        "ConceptualEntity": "Bencana"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "bencana": {
+			          "Target": {
+			            "Entity": "bencana"
+			          }
+			        },
+			        "bencana.meninggal": {
+			          "Target": {
+			            "Entity": "bencana.meninggal"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "bencana"
+			            },
+			            "Object": {
+			              "Role": "bencana.meninggal"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "bencanas_have_meninggals"
+			        }
+			      ]
+			    },
+			    "bencana_has_status_data_korban": {
+			      "Binding": {
+			        "ConceptualEntity": "Bencana"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "bencana": {
+			          "Target": {
+			            "Entity": "bencana"
+			          }
+			        },
+			        "bencana.status_data_korban": {
+			          "Target": {
+			            "Entity": "bencana.status_data_korban"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "bencana"
+			            },
+			            "Object": {
+			              "Role": "bencana.status_data_korban"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "bencanas_have_status_data_korbans"
+			        }
+			      ]
+			    },
+			    "bencana_has_penyebab": {
+			      "Binding": {
+			        "ConceptualEntity": "Bencana"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "bencana": {
+			          "Target": {
+			            "Entity": "bencana"
+			          }
+			        },
+			        "bencana.penyebab": {
+			          "Target": {
+			            "Entity": "bencana.penyebab"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "bencana"
+			            },
+			            "Object": {
+			              "Role": "bencana.penyebab"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "bencanas_have_penyebabs"
+			        }
+			      ]
+			    },
+			    "bencana_has_kabupaten_kota": {
+			      "Binding": {
+			        "ConceptualEntity": "Bencana"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "bencana": {
+			          "Target": {
+			            "Entity": "bencana"
+			          }
+			        },
+			        "bencana.kabupaten_kota": {
+			          "Target": {
+			            "Entity": "bencana.kabupaten_kota"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "bencana"
+			            },
+			            "Object": {
+			              "Role": "bencana.kabupaten_kota"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "bencanas_have_kabupaten_kota"
+			        }
+			      ]
+			    },
+			    "bencana_has_kelompok_bencana": {
+			      "Binding": {
+			        "ConceptualEntity": "Bencana"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "bencana": {
+			          "Target": {
+			            "Entity": "bencana"
+			          }
+			        },
+			        "bencana.kelompok_bencana": {
+			          "Target": {
+			            "Entity": "bencana.kelompok_bencana"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "bencana"
+			            },
+			            "Object": {
+			              "Role": "bencana.kelompok_bencana"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "bencanas_have_kelompok_bencanas"
+			        }
+			      ]
+			    },
+			    "bencana_has_jenis_bencana": {
+			      "Binding": {
+			        "ConceptualEntity": "Bencana"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "bencana": {
+			          "Target": {
+			            "Entity": "bencana"
+			          }
+			        },
+			        "bencana.jenis_bencana": {
+			          "Target": {
+			            "Entity": "bencana.jenis_bencana"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "bencana"
+			            },
+			            "Object": {
+			              "Role": "bencana.jenis_bencana"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "bencanas_have_jenis_bencanas"
+			        }
+			      ]
+			    },
+			    "bencana_has_tanggal": {
+			      "Binding": {
+			        "ConceptualEntity": "Bencana"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "bencana": {
+			          "Target": {
+			            "Entity": "bencana"
+			          }
+			        },
+			        "bencana.tanggal": {
+			          "Target": {
+			            "Entity": "bencana.tanggal"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "bencana"
+			            },
+			            "Object": {
+			              "Role": "bencana.tanggal"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "bencanas_have_tanggals"
+			        }
+			      ]
+			    },
+			    "bencana_has_kode_kab_kota": {
+			      "Binding": {
+			        "ConceptualEntity": "Bencana"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "bencana": {
+			          "Target": {
+			            "Entity": "bencana"
+			          }
+			        },
+			        "bencana.kode_kab_kota": {
+			          "Target": {
+			            "Entity": "bencana.kode_kab_kota"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "bencana"
+			            },
+			            "Object": {
+			              "Role": "bencana.kode_kab_kota"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "bencanas_have_kode_kab_kota"
+			        }
+			      ]
+			    },
+			    "bencana_has_ID_kejadian": {
+			      "Binding": {
+			        "ConceptualEntity": "Bencana"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "bencana": {
+			          "Target": {
+			            "Entity": "bencana"
+			          }
+			        },
+			        "bencana.ID_kejadian": {
+			          "Target": {
+			            "Entity": "bencana.ID_kejadian"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "bencana"
+			            },
+			            "Object": {
+			              "Role": "bencana.ID_kejadian"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "bencanas_have_ID_kejadians"
+			        }
+			      ]
+			    },
+			    "gempa_has_intensitas_kepadatan": {
+			      "Binding": {
+			        "ConceptualEntity": "Gempa"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "gempa": {
+			          "Target": {
+			            "Entity": "gempa"
+			          }
+			        },
+			        "gempa.intensitas_kepadatan": {
+			          "Target": {
+			            "Entity": "gempa.intensitas_kepadatan"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "gempa"
+			            },
+			            "Object": {
+			              "Role": "gempa.intensitas_kepadatan"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "gempas_have_intensitas_kepadatan"
+			        }
+			      ]
+			    },
+			    "gempa_has_lintang_grid_titik": {
+			      "Binding": {
+			        "ConceptualEntity": "Gempa"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "gempa": {
+			          "Target": {
+			            "Entity": "gempa"
+			          }
+			        },
+			        "gempa.lintang_grid_titik": {
+			          "Target": {
+			            "Entity": "gempa.lintang_grid_titik"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "gempa"
+			            },
+			            "Object": {
+			              "Role": "gempa.lintang_grid_titik"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "gempas_have_lintang_grid_titik"
+			        }
+			      ]
+			    },
+			    "gempa_has_bujur_grid_titik": {
+			      "Binding": {
+			        "ConceptualEntity": "Gempa"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "gempa": {
+			          "Target": {
+			            "Entity": "gempa"
+			          }
+			        },
+			        "gempa.bujur_grid_titik": {
+			          "Target": {
+			            "Entity": "gempa.bujur_grid_titik"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "gempa"
+			            },
+			            "Object": {
+			              "Role": "gempa.bujur_grid_titik"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "gempas_have_bujur_grid_titik"
+			        }
+			      ]
+			    },
+			    "gempa_has_lintang_episenter": {
+			      "Binding": {
+			        "ConceptualEntity": "Gempa"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "gempa": {
+			          "Target": {
+			            "Entity": "gempa"
+			          }
+			        },
+			        "gempa.lintang_episenter": {
+			          "Target": {
+			            "Entity": "gempa.lintang_episenter"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "gempa"
+			            },
+			            "Object": {
+			              "Role": "gempa.lintang_episenter"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "gempas_have_lintang_episenter"
+			        }
+			      ]
+			    },
+			    "gempa_has_tanggal_kejadian_terakhir": {
+			      "Binding": {
+			        "ConceptualEntity": "Gempa"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "gempa": {
+			          "Target": {
+			            "Entity": "gempa"
+			          }
+			        },
+			        "gempa.tanggal_kejadian_terakhir": {
+			          "Target": {
+			            "Entity": "gempa.tanggal_kejadian_terakhir"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "gempa"
+			            },
+			            "Object": {
+			              "Role": "gempa.tanggal_kejadian_terakhir"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "gempas_have_tanggal_kejadian_terakhir"
+			        }
+			      ]
+			    },
+			    "gempa_has_kedalaman_episenter": {
+			      "Binding": {
+			        "ConceptualEntity": "Gempa"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "gempa": {
+			          "Target": {
+			            "Entity": "gempa"
+			          }
+			        },
+			        "gempa.kedalaman_episenter": {
+			          "Target": {
+			            "Entity": "gempa.kedalaman_episenter"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "gempa"
+			            },
+			            "Object": {
+			              "Role": "gempa.kedalaman_episenter"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "gempas_have_kedalaman_episenter"
+			        }
+			      ]
+			    },
+			    "gempa_has_bujur_episenter": {
+			      "Binding": {
+			        "ConceptualEntity": "Gempa"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "gempa": {
+			          "Target": {
+			            "Entity": "gempa"
+			          }
+			        },
+			        "gempa.bujur_episenter": {
+			          "Target": {
+			            "Entity": "gempa.bujur_episenter"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "gempa"
+			            },
+			            "Object": {
+			              "Role": "gempa.bujur_episenter"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "gempas_have_bujur_episenter"
+			        }
+			      ]
+			    },
+			    "gempa_has_gempa_per_hari": {
+			      "Binding": {
+			        "ConceptualEntity": "Gempa"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "gempa": {
+			          "Target": {
+			            "Entity": "gempa"
+			          }
+			        },
+			        "gempa.gempa_per_hari": {
+			          "Target": {
+			            "Entity": "gempa.gempa_per_hari"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "gempa"
+			            },
+			            "Object": {
+			              "Role": "gempa.gempa_per_hari"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "gempas_have_gempa_per_hari"
+			        }
+			      ]
+			    },
+			    "gempa_has_gempa_dangkal": {
+			      "Binding": {
+			        "ConceptualEntity": "Gempa"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "gempa": {
+			          "Target": {
+			            "Entity": "gempa"
+			          }
+			        },
+			        "gempa.gempa_dangkal": {
+			          "Target": {
+			            "Entity": "gempa.gempa_dangkal"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "gempa"
+			            },
+			            "Object": {
+			              "Role": "gempa.gempa_dangkal"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "gempas_have__gempa_dangkal"
+			        }
+			      ]
+			    },
+			    "gempa_has_kedalaman_ratarata": {
+			      "Binding": {
+			        "ConceptualEntity": "Gempa"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "gempa": {
+			          "Target": {
+			            "Entity": "gempa"
+			          }
+			        },
+			        "gempa.kedalaman_ratarata": {
+			          "Target": {
+			            "Entity": "gempa.kedalaman_ratarata"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "gempa"
+			            },
+			            "Object": {
+			              "Role": "gempa.kedalaman_ratarata"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "gempas_have_kedalaman_ratarata"
+			        }
+			      ]
+			    },
+			    "gempa_has_magnitudo_ratarata": {
+			      "Binding": {
+			        "ConceptualEntity": "Gempa"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "gempa": {
+			          "Target": {
+			            "Entity": "gempa"
+			          }
+			        },
+			        "gempa.magnitudo_ratarata": {
+			          "Target": {
+			            "Entity": "gempa.magnitudo_ratarata"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "gempa"
+			            },
+			            "Object": {
+			              "Role": "gempa.magnitudo_ratarata"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "gempas_have_magnitudo_ratarata"
+			        }
+			      ]
+			    },
+			    "gempa_has_kelas_magnitudo": {
+			      "Binding": {
+			        "ConceptualEntity": "Gempa"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "gempa": {
+			          "Target": {
+			            "Entity": "gempa"
+			          }
+			        },
+			        "gempa.kelas_magnitudo": {
+			          "Target": {
+			            "Entity": "gempa.kelas_magnitudo"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "gempa"
+			            },
+			            "Object": {
+			              "Role": "gempa.kelas_magnitudo"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "gempas_have_kelas_magnitudos"
+			        }
+			      ]
+			    },
+			    "gempa_has_kelas_kedalaman": {
+			      "Binding": {
+			        "ConceptualEntity": "Gempa"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "gempa": {
+			          "Target": {
+			            "Entity": "gempa"
+			          }
+			        },
+			        "gempa.kelas_kedalaman": {
+			          "Target": {
+			            "Entity": "gempa.kelas_kedalaman"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "gempa"
+			            },
+			            "Object": {
+			              "Role": "gempa.kelas_kedalaman"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "gempas_have_kelas_kedalamans"
+			        }
+			      ]
+			    },
+			    "gempa_has_ada_mekanisme_sesar": {
+			      "Binding": {
+			        "ConceptualEntity": "Gempa"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "gempa": {
+			          "Target": {
+			            "Entity": "gempa"
+			          }
+			        },
+			        "gempa.ada_mekanisme_sesar": {
+			          "Target": {
+			            "Entity": "gempa.ada_mekanisme_sesar"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "gempa"
+			            },
+			            "Object": {
+			              "Role": "gempa.ada_mekanisme_sesar"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "gempas_have_ada_mekanisme_sesars"
+			        }
+			      ]
+			    },
+			    "gempa_has_wilayah_BMKG": {
+			      "Binding": {
+			        "ConceptualEntity": "Gempa"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "gempa": {
+			          "Target": {
+			            "Entity": "gempa"
+			          }
+			        },
+			        "gempa.wilayah_BMKG": {
+			          "Target": {
+			            "Entity": "gempa.wilayah_BMKG"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "gempa"
+			            },
+			            "Object": {
+			              "Role": "gempa.wilayah_BMKG"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "gempas_have_wilayah_BMKGs"
+			        }
+			      ]
+			    },
+			    "gempa_has_magnitudo": {
+			      "Binding": {
+			        "ConceptualEntity": "Gempa"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "gempa": {
+			          "Target": {
+			            "Entity": "gempa"
+			          }
+			        },
+			        "gempa.magnitudo": {
+			          "Target": {
+			            "Entity": "gempa.magnitudo"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "gempa"
+			            },
+			            "Object": {
+			              "Role": "gempa.magnitudo"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "gempas_have_magnitudos"
+			        }
+			      ]
+			    },
+			    "gempa_has_kedalaman": {
+			      "Binding": {
+			        "ConceptualEntity": "Gempa"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "gempa": {
+			          "Target": {
+			            "Entity": "gempa"
+			          }
+			        },
+			        "gempa.kedalaman": {
+			          "Target": {
+			            "Entity": "gempa.kedalaman"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "gempa"
+			            },
+			            "Object": {
+			              "Role": "gempa.kedalaman"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "gempas_have_kedalamans"
+			        }
+			      ]
+			    },
+			    "gempa_has_bujur": {
+			      "Binding": {
+			        "ConceptualEntity": "Gempa"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "gempa": {
+			          "Target": {
+			            "Entity": "gempa"
+			          }
+			        },
+			        "gempa.bujur": {
+			          "Target": {
+			            "Entity": "gempa.bujur"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "gempa"
+			            },
+			            "Object": {
+			              "Role": "gempa.bujur"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "gempas_have_bujurs"
+			        }
+			      ]
+			    },
+			    "gempa_has_lintang": {
+			      "Binding": {
+			        "ConceptualEntity": "Gempa"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "gempa": {
+			          "Target": {
+			            "Entity": "gempa"
+			          }
+			        },
+			        "gempa.lintang": {
+			          "Target": {
+			            "Entity": "gempa.lintang"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "gempa"
+			            },
+			            "Object": {
+			              "Role": "gempa.lintang"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "gempas_have_lintangs"
+			        }
+			      ]
+			    },
+			    "gempa_has_jam_kejadian": {
+			      "Binding": {
+			        "ConceptualEntity": "Gempa"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "gempa": {
+			          "Target": {
+			            "Entity": "gempa"
+			          }
+			        },
+			        "gempa.jam_kejadian": {
+			          "Target": {
+			            "Entity": "gempa.jam_kejadian"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "gempa"
+			            },
+			            "Object": {
+			              "Role": "gempa.jam_kejadian"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "gempas_have_jam_kejadians"
+			        }
+			      ]
+			    },
+			    "gempa_has_jam": {
+			      "Binding": {
+			        "ConceptualEntity": "Gempa"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "gempa": {
+			          "Target": {
+			            "Entity": "gempa"
+			          }
+			        },
+			        "gempa.jam": {
+			          "Target": {
+			            "Entity": "gempa.jam"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "gempa"
+			            },
+			            "Object": {
+			              "Role": "gempa.jam"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "gempas_have_jams"
+			        }
+			      ]
+			    },
+			    "gempa_has_tanggal": {
+			      "Binding": {
+			        "ConceptualEntity": "Gempa"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "gempa": {
+			          "Target": {
+			            "Entity": "gempa"
+			          }
+			        },
+			        "gempa.tanggal": {
+			          "Target": {
+			            "Entity": "gempa.tanggal"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "gempa"
+			            },
+			            "Object": {
+			              "Role": "gempa.tanggal"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "gempas_have_tanggals"
+			        }
+			      ]
+			    },
+			    "gempa_has_ID_gempa": {
+			      "Binding": {
+			        "ConceptualEntity": "Gempa"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "gempa": {
+			          "Target": {
+			            "Entity": "gempa"
+			          }
+			        },
+			        "gempa.ID_gempa": {
+			          "Target": {
+			            "Entity": "gempa.ID_gempa"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "gempa"
+			            },
+			            "Object": {
+			              "Role": "gempa.ID_gempa"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "gempas_have_ID_gempas"
+			        }
+			      ]
+			    },
+			    "gempa_has_wilayah_gempa": {
+			      "Binding": {
+			        "ConceptualEntity": "Gempa"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "gempa": {
+			          "Target": {
+			            "Entity": "gempa"
+			          }
+			        },
+			        "gempa.wilayah_gempa": {
+			          "Target": {
+			            "Entity": "gempa.wilayah_gempa"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "gempa"
+			            },
+			            "Object": {
+			              "Role": "gempa.wilayah_gempa"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "gempas_have_wilayah_gempa"
+			        }
+			      ]
+			    },
+			    "bencana_has_kejadian_gempa_BNPB": {
+			      "Binding": {
+			        "ConceptualEntity": "Bencana"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "bencana": {
+			          "Target": {
+			            "Entity": "bencana"
+			          }
+			        },
+			        "bencana.kejadian_gempa_BNPB": {
+			          "Target": {
+			            "Entity": "bencana.kejadian_gempa_BNPB"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "bencana"
+			            },
+			            "Object": {
+			              "Role": "bencana.kejadian_gempa_BNPB"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "bencanas_have_kejadian_gempa_BNPB"
+			        }
+			      ]
+			    },
+			    "bencana_has_meninggal_akibat_gempa": {
+			      "Binding": {
+			        "ConceptualEntity": "Bencana"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "bencana": {
+			          "Target": {
+			            "Entity": "bencana"
+			          }
+			        },
+			        "bencana.meninggal_akibat_gempa": {
+			          "Target": {
+			            "Entity": "bencana.meninggal_akibat_gempa"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "bencana"
+			            },
+			            "Object": {
+			              "Role": "bencana.meninggal_akibat_gempa"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "bencanas_have_meninggal_akibat_gempa"
+			        }
+			      ]
+			    },
+			    "bencana_has_rumah_rusak_akibat_gempa": {
+			      "Binding": {
+			        "ConceptualEntity": "Bencana"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "bencana": {
+			          "Target": {
+			            "Entity": "bencana"
+			          }
+			        },
+			        "bencana.rumah_rusak_akibat_gempa": {
+			          "Target": {
+			            "Entity": "bencana.rumah_rusak_akibat_gempa"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "bencana"
+			            },
+			            "Object": {
+			              "Role": "bencana.rumah_rusak_akibat_gempa"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "bencanas_have_rumah_rusak_akibat_gempa"
+			        }
+			      ]
+			    },
+			    "bencana_has_korban_hilang": {
+			      "Binding": {
+			        "ConceptualEntity": "Bencana"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "bencana": {
+			          "Target": {
+			            "Entity": "bencana"
+			          }
+			        },
+			        "bencana.korban_hilang": {
+			          "Target": {
+			            "Entity": "bencana.korban_hilang"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "bencana"
+			            },
+			            "Object": {
+			              "Role": "bencana.korban_hilang"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "bencanas_have_korban_hilang"
+			        }
+			      ]
+			    },
+			    "bencana_has_data_korban_dilaporkan": {
+			      "Binding": {
+			        "ConceptualEntity": "Bencana"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "bencana": {
+			          "Target": {
+			            "Entity": "bencana"
+			          }
+			        },
+			        "bencana.data_korban_dilaporkan": {
+			          "Target": {
+			            "Entity": "bencana.data_korban_dilaporkan"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "bencana"
+			            },
+			            "Object": {
+			              "Role": "bencana.data_korban_dilaporkan"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "bencanas_have__data_korban_dilaporkan"
+			        }
+			      ]
+			    },
+			    "bencana_has_total_rumah_rusak": {
+			      "Binding": {
+			        "ConceptualEntity": "Bencana"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "bencana": {
+			          "Target": {
+			            "Entity": "bencana"
+			          }
+			        },
+			        "bencana.total_rumah_rusak": {
+			          "Target": {
+			            "Entity": "bencana.total_rumah_rusak"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "bencana"
+			            },
+			            "Object": {
+			              "Role": "bencana.total_rumah_rusak"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "bencanas_have_total_rumah_rusak"
+			        }
+			      ]
+			    },
+			    "bencana_has_korban_meninggal": {
+			      "Binding": {
+			        "ConceptualEntity": "Bencana"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "bencana": {
+			          "Target": {
+			            "Entity": "bencana"
+			          }
+			        },
+			        "bencana.korban_meninggal": {
+			          "Target": {
+			            "Entity": "bencana.korban_meninggal"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "bencana"
+			            },
+			            "Object": {
+			              "Role": "bencana.korban_meninggal"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "bencanas_have_korban_meninggal"
+			        }
+			      ]
+			    },
+			    "bencana_has_jumlah_kejadian": {
+			      "Binding": {
+			        "ConceptualEntity": "Bencana"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "bencana": {
+			          "Target": {
+			            "Entity": "bencana"
+			          }
+			        },
+			        "bencana.jumlah_kejadian": {
+			          "Target": {
+			            "Entity": "bencana.jumlah_kejadian"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "bencana"
+			            },
+			            "Object": {
+			              "Role": "bencana.jumlah_kejadian"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "bencanas_have_jumlah_kejadian"
+			        }
+			      ]
+			    },
+			    "gempa_has_gempa_m6": {
+			      "Binding": {
+			        "ConceptualEntity": "Gempa"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "gempa": {
+			          "Target": {
+			            "Entity": "gempa"
+			          }
+			        },
+			        "gempa.gempa_m6": {
+			          "Target": {
+			            "Entity": "gempa.gempa_m6"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "gempa"
+			            },
+			            "Object": {
+			              "Role": "gempa.gempa_m6"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "gempas_have_gempa_m6"
+			        }
+			      ]
+			    },
+			    "gempa_has_magnitudo_maks": {
+			      "Binding": {
+			        "ConceptualEntity": "Gempa"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "gempa": {
+			          "Target": {
+			            "Entity": "gempa"
+			          }
+			        },
+			        "gempa.magnitudo_maks": {
+			          "Target": {
+			            "Entity": "gempa.magnitudo_maks"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "gempa"
+			            },
+			            "Object": {
+			              "Role": "gempa.magnitudo_maks"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "gempas_have_magnitudo_maks"
+			        }
+			      ]
+			    },
+			    "gempa_has_gempa_m5": {
+			      "Binding": {
+			        "ConceptualEntity": "Gempa"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "gempa": {
+			          "Target": {
+			            "Entity": "gempa"
+			          }
+			        },
+			        "gempa.gempa_m5": {
+			          "Target": {
+			            "Entity": "gempa.gempa_m5"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "gempa"
+			            },
+			            "Object": {
+			              "Role": "gempa.gempa_m5"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "gempas_have_gempa_m5"
+			        }
+			      ]
+			    },
+			    "gempa_has_jumlah_gempa": {
+			      "Binding": {
+			        "ConceptualEntity": "Gempa"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "gempa": {
+			          "Target": {
+			            "Entity": "gempa"
+			          }
+			        },
+			        "gempa.jumlah_gempa": {
+			          "Target": {
+			            "Entity": "gempa.jumlah_gempa"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "gempa"
+			            },
+			            "Object": {
+			              "Role": "gempa.jumlah_gempa"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "gempas_have_jumlah_gempa"
+			        }
+			      ]
+			    },
+			    "dim_provinsi_in_ibu_kota": {
+			      "Binding": {
+			        "ConceptualEntity": "Dim_Provinsi"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "dim_provinsi": {
+			          "Target": {
+			            "Entity": "dim_provinsi"
+			          }
+			        },
+			        "dim_provinsi.ibu_kota": {
+			          "Target": {
+			            "Entity": "dim_provinsi.ibu_kota"
+			          }
+			        }
+			      },
+			      "SemanticSlots": {
+			        "Where": {
+			          "Role": "dim_provinsi.ibu_kota"
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Preposition": {
+			            "Subject": {
+			              "Role": "dim_provinsi"
+			            },
+			            "Prepositions": [
+			              {
+			                "in": {
+			                  "State": "Generated"
+			                }
+			              }
+			            ],
+			            "Object": {
+			              "Role": "dim_provinsi.ibu_kota"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "dim_provinsis_are_in_ibu_kota"
+			        }
+			      ]
+			    },
+			    "dim_provinsi_in_provinsi": {
+			      "Binding": {
+			        "ConceptualEntity": "Dim_Provinsi"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "dim_provinsi": {
+			          "Target": {
+			            "Entity": "dim_provinsi"
+			          }
+			        },
+			        "dim_provinsi.provinsi": {
+			          "Target": {
+			            "Entity": "dim_provinsi.provinsi"
+			          }
+			        }
+			      },
+			      "SemanticSlots": {
+			        "Where": {
+			          "Role": "dim_provinsi.provinsi"
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Preposition": {
+			            "Subject": {
+			              "Role": "dim_provinsi"
+			            },
+			            "Prepositions": [
+			              {
+			                "in": {
+			                  "State": "Generated"
+			                }
+			              }
+			            ],
+			            "Object": {
+			              "Role": "dim_provinsi.provinsi"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "dim_provinsis_are_in_provinsis"
+			        }
+			      ]
+			    }
+			  },
+			  "Agents": {
+			    "Internal": {
+			      "Version": "1.1.0"
+			    }
+			  }
+			}
+		contentType: json
+

@@ -1,0 +1,11 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/gitIntegration/platformProperties/2.0.0/schema.json",
+  "metadata": {
+    "type": "SemanticModel",
+    "displayName": "UAS_DataVisual"
+  },
+  "config": {
+    "version": "2.0",
+    "logicalId": "76715cf5-d426-48b7-b0a9-148642f34bee"
+  }
+}

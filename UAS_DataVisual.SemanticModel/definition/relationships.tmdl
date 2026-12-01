@@ -1,0 +1,20 @@
+relationship 8ea8f821-eb3c-4dda-bd11-dbb80624b832
+	fromColumn: Gempa.Tanggal
+	toColumn: Dim_Tanggal.Tanggal
+
+relationship a7bddeec-c62b-4821-93e6-9031324900e8
+	fromColumn: Bencana.Tanggal
+	toColumn: Dim_Tanggal.Tanggal
+
+relationship 9546ec8e-8fb8-492e-a471-49d7a55cf714
+	fromColumn: Bencana.'Provinsi Key'
+	toColumn: Dim_Provinsi.'Provinsi Key'
+
+relationship ca3bce55-a252-4a39-8550-970166a4f6f7
+	fromColumn: Dim_Provinsi.Pulau
+	toColumn: Dim_Pulau.Pulau
+
+relationship e810bb08-f4f2-4bb9-83f0-dc25462650ce
+	fromColumn: Gempa.Pulau
+	toColumn: Dim_Pulau.Pulau
+

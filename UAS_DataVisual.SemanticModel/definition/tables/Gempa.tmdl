@@ -1,0 +1,392 @@
+table Gempa
+	lineageTag: 69d0aa54-d7f6-4141-9abc-c780332deef0
+
+	measure 'Jumlah Gempa' = COUNTROWS ( Gempa )
+		formatString: #,0
+		displayFolder: Gempa (BMKG)
+		lineageTag: 1e4fdf33-1661-4f06-9383-76a33c7d508c
+
+	measure 'Gempa M≥5' = CALCULATE ( COUNTROWS ( Gempa ), KEEPFILTERS ( Gempa[Magnitudo] >= 5 ) )
+		formatString: #,0
+		displayFolder: Gempa (BMKG)
+		lineageTag: c92e42b1-b858-44b9-a87a-c80986bd662e
+
+	measure 'Gempa M≥6' = CALCULATE ( COUNTROWS ( Gempa ), KEEPFILTERS ( Gempa[Magnitudo] >= 6 ) )
+		formatString: #,0
+		displayFolder: Gempa (BMKG)
+		lineageTag: 1d399925-35ae-4f3b-bcc6-05c003e88828
+
+	measure 'Magnitudo Maks' = MAX ( Gempa[Magnitudo] )
+		formatString: 0.0
+		displayFolder: Gempa (BMKG)
+		lineageTag: 5d802f71-fad1-4892-a350-aad833fe9d1e
+
+	measure 'Magnitudo Rata-rata' = AVERAGE ( Gempa[Magnitudo] )
+		formatString: 0.00
+		displayFolder: Gempa (BMKG)
+		lineageTag: 09496a8b-9e66-4f50-a622-8e6adf8f9e55
+
+	measure 'Kedalaman Rata-rata (km)' = AVERAGE ( Gempa[Kedalaman (km)] )
+		formatString: #,0
+		displayFolder: Gempa (BMKG)
+		lineageTag: d02776c4-d67b-4a00-b0f8-211fe84e8d5a
+
+	measure '% Gempa Dangkal' = DIVIDE ( CALCULATE ( COUNTROWS ( Gempa ), KEEPFILTERS ( Gempa[Kedalaman (km)] < 70 ) ), [Jumlah Gempa] )
+		formatString: 0.0%
+		displayFolder: Gempa (BMKG)
+		lineageTag: 5d439cb7-a478-4599-8b5e-60254b527e96
+
+	measure 'Gempa per Hari' = DIVIDE ( [Jumlah Gempa], DATEDIFF ( MIN ( Gempa[Tanggal] ), MAX ( Gempa[Tanggal] ), DAY ) + 1 )
+		formatString: #,0.0
+		displayFolder: Gempa (BMKG)
+		lineageTag: f296cb8d-96ec-4872-a714-64a202035b04
+
+	measure 'Bujur Episenter' = AVERAGE ( Gempa[Bujur] )
+		formatString: 0.00
+		displayFolder: Gempa (BMKG)
+		lineageTag: 98cf83a3-67d9-4a55-b0f6-91487f169e82
+
+	measure 'Kedalaman Episenter (km)' = AVERAGE ( Gempa[Kedalaman (km)] )
+		formatString: #,0
+		displayFolder: Gempa (BMKG)
+		lineageTag: 403ae20a-de88-41d3-ba53-7a871e797f11
+
+	measure 'Tanggal Kejadian Terakhir' = MAX ( Gempa[Tanggal] )
+		formatString: dd mmm yyyy
+		displayFolder: Gempa (BMKG)
+		lineageTag: 37e1314f-fc3b-403a-ae5a-f0ce4b4be851
+
+	measure 'Wilayah Gempa' =
+			// Wilayah BMKG yang paling sering di titik/kotak ini, dalam Bahasa Indonesia
+			VAR Daftar = ADDCOLUMNS ( VALUES ( Gempa[Wilayah BMKG] ), "@Jumlah", CALCULATE ( COUNTROWS ( Gempa ) ) )
+			VAR Teratas = MAXX ( TOPN ( 1, Daftar, [@Jumlah], DESC, Gempa[Wilayah BMKG], ASC ), Gempa[Wilayah BMKG] )
+			RETURN
+			    SWITCH ( Teratas,
+			        "Sumbawa Region - Indonesia", "Wilayah Sumbawa, NTB",
+			        "Sulawesi - Indonesia", "Sulawesi",
+			        "Minahassa Peninsula - Sulawesi", "Semenanjung Minahasa, Sulawesi Utara",
+			        "Java - Indonesia", "Pulau Jawa",
+			        "Northern Sumatra - Indonesia", "Sumatra bagian utara",
+			        "Northern Molucca Sea", "Laut Maluku bagian utara",
+			        "Southern Sumatra - Indonesia", "Sumatra bagian selatan",
+			        "Seram - Indonesia", "Pulau Seram, Maluku",
+			        "Banda Sea", "Laut Banda",
+			        "Halmahera - Indonesia", "Halmahera, Maluku Utara",
+			        "Irian Jaya Region - Indonesia", "Wilayah Papua",
+			        "Flores Sea", "Laut Flores",
+			        "Flores Region - Indonesia", "Wilayah Flores, NTT",
+			        "Talaud Islands - Indonesia", "Kepulauan Talaud, Sulawesi Utara",
+			        "Sumba Region - Indonesia", "Wilayah Sumba, NTT",
+			        "South of Java - Indonesia", "Selatan Pulau Jawa",
+			        "Timor Region", "Wilayah Timor",
+			        "Irian Jaya - Indonesia", "Papua",
+			        "Near North Coast of Irian Jaya", "Dekat pantai utara Papua",
+			        "Ceram Sea", "Laut Seram",
+			        "Bali Region - Indonesia", "Wilayah Bali",
+			        "Sunda Strait - Indonesia", "Selat Sunda",
+			        "Southern Molucca Sea", "Laut Maluku bagian selatan",
+			        "Off West Coast of Northern Sumatra", "Lepas pantai barat Sumatra Utara",
+			        "Southwest of Sumatra - Indonesia", "Barat daya Sumatra",
+			        "South of Bali - Indonesia", "Selatan Bali",
+			        "Mindanao - Philippines", "Mindanao, Filipina",
+			        "Bali Sea", "Laut Bali",
+			        "South of Sumbawa - Indonesia", "Selatan Sumbawa, NTB",
+			        "Celebes Sea", "Laut Sulawesi",
+			        "Savu Sea", "Laut Sawu",
+			        "North of Halmahera - Indonesia", "Utara Halmahera, Maluku Utara",
+			        "Tanimbar Islands Reg. - Indonesia", "Kepulauan Tanimbar, Maluku",
+			        "Aru Islands Region - Indonesia", "Kepulauan Aru, Maluku",
+			        "New Guinea - Papua New Guinea", "Papua Nugini",
+			        "Philippine Islands Region", "Kepulauan Filipina",
+			        "Borneo", "Kalimantan",
+			        "Buru - Indonesia", "Pulau Buru, Maluku",
+			        "Java Sea", "Laut Jawa",
+			        "Timor Sea", "Laut Timor",
+			        "Near N. Coast of New Guinea - PNG.", "Pantai utara Papua Nugini",
+			        "W. Caroline Islands - Micronesia", "Kepulauan Caroline, Mikronesia",
+			        "East of Philippine Islands", "Timur Filipina",
+			        "South China Sea", "Laut Cina Selatan",
+			        "Arafura Sea", "Laut Arafura",
+			        "Sulu Archipelago - Philippines", "Kepulauan Sulu, Filipina",
+			        "Near S. Coast of New Guinea - PNG.", "Pantai selatan Papua Nugini",
+			        "Malay Peninsula", "Semenanjung Malaya",
+			        "Near South Coast of Irian Jaya", "Dekat pantai selatan Papua",
+			        "South Indian Ocean", "Samudra Hindia bagian selatan",
+			        Teratas )
+		displayFolder: Gempa (BMKG)
+		lineageTag: d86da737-8040-46a6-a1c1-c91fc8fd7723
+
+	measure 'Lintang Episenter' = AVERAGE ( Gempa[Lintang] )
+		formatString: 0.00
+		displayFolder: Gempa (BMKG)\Peta
+		lineageTag: 44b45361-ff42-4d85-9b8e-96f438070da5
+
+	measure 'Bujur Grid Titik' = AVERAGE ( Gempa[Bujur Grid] )
+		formatString: 0.00
+		displayFolder: Gempa (BMKG)\Peta
+		lineageTag: fd00989f-b5a2-45d0-8462-61e9a9fbf0ad
+
+	measure 'Lintang Grid Titik' = AVERAGE ( Gempa[Lintang Grid] )
+		formatString: 0.00
+		displayFolder: Gempa (BMKG)\Peta
+		lineageTag: 601c92dc-fff5-460c-969d-868be6f0f17d
+
+	measure 'Intensitas Kepadatan' = LN ( [Jumlah Gempa] + 1 )
+		formatString: 0.00
+		displayFolder: Gempa (BMKG)\Peta
+		lineageTag: f7336ac0-5082-4276-a1d5-e8316490bd26
+
+	column 'ID Gempa'
+		dataType: int64
+		formatString: 0
+		lineageTag: d50d20b3-a56c-4401-a569-6197887937f1
+		summarizeBy: none
+		sourceColumn: ID Gempa
+
+		annotation SummarizationSetBy = User
+
+	column Tanggal
+		dataType: dateTime
+		formatString: dd mmm yyyy
+		lineageTag: 188dcaa5-dbef-4f71-9a0a-3ce494b7d359
+		summarizeBy: none
+		sourceColumn: Tanggal
+
+		annotation SummarizationSetBy = User
+
+		annotation UnderlyingDateTimeDataType = Date
+
+	column Jam
+		dataType: dateTime
+		formatString: Long Time
+		lineageTag: e3196edf-a07e-479f-83c0-b95744c1afe4
+		summarizeBy: none
+		sourceColumn: Jam
+
+		annotation SummarizationSetBy = User
+
+		annotation UnderlyingDateTimeDataType = Time
+
+	column 'Jam Kejadian'
+		dataType: int64
+		formatString: 0
+		lineageTag: e3ff975f-f473-49a8-8963-84a2527e15cd
+		summarizeBy: none
+		sourceColumn: Jam Kejadian
+
+		annotation SummarizationSetBy = User
+
+	column Lintang
+		dataType: double
+		formatString: 0.00
+		lineageTag: 5ba780fc-9026-41e9-be90-aae3f62833bd
+		dataCategory: Latitude
+		summarizeBy: none
+		sourceColumn: Lintang
+
+		annotation SummarizationSetBy = User
+
+	column Bujur
+		dataType: double
+		formatString: 0.00
+		lineageTag: f2c27d3c-c64d-48f8-bdca-f1442d686bab
+		dataCategory: Longitude
+		summarizeBy: none
+		sourceColumn: Bujur
+
+		annotation SummarizationSetBy = User
+
+	column 'Kedalaman (km)'
+		dataType: double
+		formatString: #,0
+		lineageTag: 36a207ca-fc94-4b3d-b07c-70c6c654120a
+		summarizeBy: none
+		sourceColumn: Kedalaman (km)
+
+		annotation SummarizationSetBy = User
+
+	column Magnitudo
+		dataType: double
+		formatString: 0.0
+		lineageTag: 333b385e-6157-4641-83d8-a8fe77f76172
+		summarizeBy: none
+		sourceColumn: Magnitudo
+
+		annotation SummarizationSetBy = User
+
+	column 'Wilayah BMKG'
+		dataType: string
+		lineageTag: 497f2bc0-59b2-4c31-860d-394745ebeaa1
+		summarizeBy: none
+		sourceColumn: Wilayah BMKG
+
+		annotation SummarizationSetBy = User
+
+	column 'Ada Mekanisme Sesar'
+		dataType: string
+		lineageTag: 2370c20c-b923-4608-9d99-fae1feccb6e7
+		summarizeBy: none
+		sourceColumn: Ada Mekanisme Sesar
+
+		annotation SummarizationSetBy = User
+
+	column 'Kelas Kedalaman'
+		dataType: string
+		lineageTag: 866894b2-5183-4f2c-ae33-853b302c106f
+		summarizeBy: none
+		sourceColumn: Kelas Kedalaman
+		sortByColumn: 'Urut Kedalaman'
+
+		annotation SummarizationSetBy = User
+
+	column 'Urut Kedalaman'
+		dataType: int64
+		isHidden
+		formatString: 0
+		lineageTag: 7bc4f93e-e7b8-48db-a52e-a61972927f54
+		summarizeBy: none
+		sourceColumn: Urut Kedalaman
+
+		annotation SummarizationSetBy = User
+
+	column 'Kelas Magnitudo'
+		dataType: string
+		lineageTag: f902cdb6-1477-4c75-ad8e-7010b41f99d1
+		summarizeBy: none
+		sourceColumn: Kelas Magnitudo
+		sortByColumn: 'Urut Magnitudo'
+
+		annotation SummarizationSetBy = User
+
+	column 'Urut Magnitudo'
+		dataType: int64
+		isHidden
+		formatString: 0
+		lineageTag: 4af2167f-eb84-4b30-a43b-07558630c363
+		summarizeBy: none
+		sourceColumn: Urut Magnitudo
+
+		annotation SummarizationSetBy = User
+
+	column Pulau
+		dataType: string
+		isHidden
+		lineageTag: 56ecf3c2-6a1f-435c-ade3-f66874fac095
+		summarizeBy: none
+		sourceColumn: Pulau
+
+		annotation SummarizationSetBy = User
+
+	column 'Lintang Grid'
+		dataType: double
+		isHidden
+		formatString: 0.00
+		lineageTag: 749e8f86-a9fe-412f-a152-5b15282eda22
+		dataCategory: Latitude
+		summarizeBy: none
+		sourceColumn: Lintang Grid
+
+		annotation SummarizationSetBy = User
+
+	column 'Bujur Grid'
+		dataType: double
+		isHidden
+		formatString: 0.00
+		lineageTag: 31e67564-27fb-446b-8a24-00045037e7a8
+		dataCategory: Longitude
+		summarizeBy: none
+		sourceColumn: Bujur Grid
+
+		annotation SummarizationSetBy = User
+
+	column 'Grid Key'
+		dataType: string
+		isHidden
+		lineageTag: 857f3307-72a9-4aca-a52d-c81ae7a8fef4
+		summarizeBy: none
+		sourceColumn: Grid Key
+
+		annotation SummarizationSetBy = User
+
+	partition Gempa = m
+		mode: import
+		source =
+				let
+				    // Sumber: katalog gempa BMKG (CSV, pemisah desimal titik -> dibaca dengan culture en-US)
+				    Sumber = Csv.Document(File.Contents(Folder_Data & "katalog_gempa.csv"), [Delimiter = ",", Columns = 13, Encoding = 65001, QuoteStyle = QuoteStyle.None]),
+				    Header = Table.PromoteHeaders(Sumber, [PromoteAllScalars = true]),
+				    PilihKolom = Table.SelectColumns(Header, {"tgl", "ot", "lat", "lon", "depth", "mag", "remark", "strike1"}),
+				    // Katalog sumber mencatat 2.735 gempa dua kali (versi dengan & tanpa mekanisme sesar).
+				    // Urutkan agar baris bermekanisme di atas, lalu buang duplikat berdasarkan waktu+lokasi+kedalaman+magnitudo.
+				    UrutMekanisme = Table.Buffer(Table.Sort(PilihKolom, {{"strike1", Order.Descending}})),
+				    TanpaDuplikat = Table.Distinct(UrutMekanisme, {"tgl", "ot", "lat", "lon", "depth", "mag"}),
+				    UrutWaktu = Table.Sort(TanpaDuplikat, {{"tgl", Order.Ascending}, {"ot", Order.Ascending}}),
+				    TipeAngka = Table.TransformColumnTypes(UrutWaktu, {{"lat", type number}, {"lon", type number}, {"depth", type number}, {"mag", type number}, {"remark", type text}, {"strike1", type text}}, "en-US"),
+				    TipeWaktu = Table.TransformColumns(TipeAngka, {
+				        {"tgl", each Date.FromText(_, [Format = "yyyy/MM/dd", Culture = "en-US"]), type date},
+				        {"ot", each Time.FromText(Text.Start(_, 8), [Format = "HH:mm:ss", Culture = "en-US"]), type time},
+				        {"remark", Text.Trim, type text}
+				    }),
+				    // Periode analisis disamakan dengan BNPB: 1 Jan 2018 s.d. 31 Des 2022 (lima tahun penuh di kedua data)
+				    Periode = Table.SelectRows(TipeWaktu, each [tgl] >= #date(2018, 1, 1) and [tgl] <= #date(2022, 12, 31)),
+				    Mekanisme = Table.AddColumn(Periode, "Ada Mekanisme Sesar", each if [strike1] = null or Text.Trim([strike1]) = "" then "Tidak" else "Ya", type text),
+				    HapusStrike = Table.RemoveColumns(Mekanisme, {"strike1"}),
+				    Ganti = Table.RenameColumns(HapusStrike, {{"tgl", "Tanggal"}, {"ot", "Jam"}, {"lat", "Lintang"}, {"lon", "Bujur"}, {"depth", "Kedalaman (km)"}, {"mag", "Magnitudo"}, {"remark", "Wilayah BMKG"}}),
+				    Indeks = Table.AddIndexColumn(Ganti, "ID Gempa", 1, 1, Int64.Type),
+				    JamKe = Table.AddColumn(Indeks, "Jam Kejadian", each Time.Hour([Jam]), Int64.Type),
+				    KelasDalam = Table.AddColumn(JamKe, "Kelas Kedalaman", each if [#"Kedalaman (km)"] < 70 then "Dangkal (<70 km)" else if [#"Kedalaman (km)"] <= 300 then "Menengah (70-300 km)" else "Dalam (>300 km)", type text),
+				    UrutDalam = Table.AddColumn(KelasDalam, "Urut Kedalaman", each if [#"Kedalaman (km)"] < 70 then 1 else if [#"Kedalaman (km)"] <= 300 then 2 else 3, Int64.Type),
+				    KelasMag = Table.AddColumn(UrutDalam, "Kelas Magnitudo", each let m = [Magnitudo] in if m < 3 then "< 3,0 Mikro" else if m < 4 then "3,0-3,9 Minor" else if m < 5 then "4,0-4,9 Ringan" else if m < 6 then "5,0-5,9 Sedang" else if m < 7 then "6,0-6,9 Kuat" else ">= 7,0 Besar", type text),
+				    UrutMag = Table.AddColumn(KelasMag, "Urut Magnitudo", each let m = [Magnitudo] in if m < 3 then 1 else if m < 4 then 2 else if m < 5 then 3 else if m < 6 then 4 else if m < 7 then 5 else 6, Int64.Type),
+				    // Pemetaan wilayah BMKG (kolom remark) ke pulau/kepulauan besar
+				    PetaPulau = [
+				        #"Northern Sumatra - Indonesia" = "Sumatera",
+				        #"Southern Sumatra - Indonesia" = "Sumatera",
+				        #"Off West Coast of Northern Sumatra" = "Sumatera",
+				        #"Southwest of Sumatra - Indonesia" = "Sumatera",
+				        #"Sunda Strait - Indonesia" = "Sumatera",
+				        #"Java - Indonesia" = "Jawa",
+				        #"South of Java - Indonesia" = "Jawa",
+				        #"Java Sea" = "Jawa",
+				        #"Bali Region - Indonesia" = "Bali & Nusa Tenggara",
+				        #"South of Bali - Indonesia" = "Bali & Nusa Tenggara",
+				        #"Bali Sea" = "Bali & Nusa Tenggara",
+				        #"Sumbawa Region - Indonesia" = "Bali & Nusa Tenggara",
+				        #"South of Sumbawa - Indonesia" = "Bali & Nusa Tenggara",
+				        #"Flores Region - Indonesia" = "Bali & Nusa Tenggara",
+				        #"Flores Sea" = "Bali & Nusa Tenggara",
+				        #"Sumba Region - Indonesia" = "Bali & Nusa Tenggara",
+				        #"Savu Sea" = "Bali & Nusa Tenggara",
+				        #"Timor Region" = "Bali & Nusa Tenggara",
+				        #"Timor Sea" = "Bali & Nusa Tenggara",
+				        #"Borneo" = "Kalimantan",
+				        #"Minahassa Peninsula - Sulawesi" = "Sulawesi",
+				        #"Sulawesi - Indonesia" = "Sulawesi",
+				        #"Talaud Islands - Indonesia" = "Sulawesi",
+				        #"Celebes Sea" = "Sulawesi",
+				        #"Banda Sea" = "Maluku",
+				        #"Northern Molucca Sea" = "Maluku",
+				        #"Southern Molucca Sea" = "Maluku",
+				        #"Seram - Indonesia" = "Maluku",
+				        #"Halmahera - Indonesia" = "Maluku",
+				        #"North of Halmahera - Indonesia" = "Maluku",
+				        #"Ceram Sea" = "Maluku",
+				        #"Tanimbar Islands Reg. - Indonesia" = "Maluku",
+				        #"Aru Islands Region - Indonesia" = "Maluku",
+				        #"Buru - Indonesia" = "Maluku",
+				        #"Arafura Sea" = "Maluku",
+				        #"Irian Jaya Region - Indonesia" = "Papua",
+				        #"Irian Jaya - Indonesia" = "Papua",
+				        #"Near North Coast of Irian Jaya" = "Papua",
+				        #"Near South Coast of Irian Jaya" = "Papua"
+				    ],
+				    Pulau = Table.AddColumn(UrutMag, "Pulau", each Record.FieldOrDefault(PetaPulau, [Wilayah BMKG], "Luar Indonesia"), type text),
+				    // Grid 0,25 derajat untuk peta kepadatan (heatmap) seluruh katalog
+				    GridLat = Table.AddColumn(Pulau, "Lintang Grid", each Number.Round([Lintang] * 4, 0) / 4, type number),
+				    GridLon = Table.AddColumn(GridLat, "Bujur Grid", each Number.Round([Bujur] * 4, 0) / 4, type number),
+				    GridKey = Table.AddColumn(GridLon, "Grid Key", each Number.ToText([Lintang Grid], "0.00", "en-US") & "|" & Number.ToText([Bujur Grid], "0.00", "en-US"), type text)
+				in
+				    GridKey
+
+	annotation PBI_ResultType = Table
+

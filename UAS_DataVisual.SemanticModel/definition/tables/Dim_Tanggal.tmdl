@@ -1,0 +1,79 @@
+table Dim_Tanggal
+	lineageTag: e3da46eb-9297-440c-a688-3d7c2f487f7e
+	dataCategory: Time
+
+	column Tanggal
+		dataType: dateTime
+		isKey
+		formatString: dd mmm yyyy
+		lineageTag: ae62961f-68f1-4214-b2ce-b38fa53b00fd
+		summarizeBy: none
+		sourceColumn: Tanggal
+
+		annotation SummarizationSetBy = User
+
+		annotation UnderlyingDateTimeDataType = Date
+
+	column Tahun
+		dataType: int64
+		formatString: 0
+		lineageTag: 4a0f96bc-63c0-4420-b35f-405b8252ed9b
+		summarizeBy: none
+		sourceColumn: Tahun
+
+		annotation SummarizationSetBy = User
+
+	column 'Bulan No'
+		dataType: int64
+		isHidden
+		formatString: 0
+		lineageTag: 3014ef5f-eac0-46a5-b66c-e3b273a3943a
+		summarizeBy: none
+		sourceColumn: Bulan No
+
+		annotation SummarizationSetBy = User
+
+	column Bulan
+		dataType: string
+		lineageTag: bc345ccb-6a25-4d76-ab59-4c6263e54b9e
+		summarizeBy: none
+		sourceColumn: Bulan
+		sortByColumn: 'Bulan No'
+
+		annotation SummarizationSetBy = User
+
+	column Kuartal
+		dataType: string
+		lineageTag: 8cc7138a-4d5c-452d-9e68-9a08042e6f90
+		summarizeBy: none
+		sourceColumn: Kuartal
+
+		annotation SummarizationSetBy = User
+
+	column Tahun-Bulan
+		dataType: string
+		lineageTag: 48f46fe4-1deb-4701-85ed-9909e6387165
+		summarizeBy: none
+		sourceColumn: Tahun-Bulan
+
+		annotation SummarizationSetBy = User
+
+	partition Dim_Tanggal = m
+		mode: import
+		source =
+				let
+				    // Tabel kalender periode analisis 2018-2022
+				    Mulai = #date(2018, 1, 1),
+				    Selesai = #date(2022, 12, 31),
+				    Daftar = List.Dates(Mulai, Duration.Days(Selesai - Mulai) + 1, #duration(1, 0, 0, 0)),
+				    Tabel = Table.FromList(Daftar, Splitter.SplitByNothing(), type table [Tanggal = date]),
+				    Tahun = Table.AddColumn(Tabel, "Tahun", each Date.Year([Tanggal]), Int64.Type),
+				    BulanNo = Table.AddColumn(Tahun, "Bulan No", each Date.Month([Tanggal]), Int64.Type),
+				    Bulan = Table.AddColumn(BulanNo, "Bulan", each {"Jan", "Feb", "Mar", "Apr", "Mei", "Jun", "Jul", "Agu", "Sep", "Okt", "Nov", "Des"}{[Bulan No] - 1}, type text),
+				    Kuartal = Table.AddColumn(Bulan, "Kuartal", each "Q" & Text.From(Date.QuarterOfYear([Tanggal])), type text),
+				    TahunBulan = Table.AddColumn(Kuartal, "Tahun-Bulan", each Date.ToText([Tanggal], [Format = "yyyy-MM", Culture = "en-US"]), type text)
+				in
+				    TahunBulan
+
+	annotation PBI_ResultType = Table
+

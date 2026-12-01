@@ -1,0 +1,274 @@
+table Bencana
+	lineageTag: 0f618882-2f59-4418-a051-812fa2965f47
+
+	measure 'Jumlah Kejadian' = COUNTROWS ( Bencana )
+		formatString: #,0
+		displayFolder: Bencana (BNPB)
+		lineageTag: 9f499be0-a2c5-414c-9c77-4d4359fb2e73
+
+	measure 'Korban Meninggal' = SUM ( Bencana[Meninggal] )
+		formatString: #,0
+		displayFolder: Bencana (BNPB)
+		lineageTag: c0026eb7-8447-478f-86d5-316404a6b38f
+
+	measure 'Korban Hilang' = SUM ( Bencana[Hilang] )
+		formatString: #,0
+		displayFolder: Bencana (BNPB)
+		lineageTag: 30955d91-ea64-4fa7-bdc5-905acd6311c5
+
+	measure 'Korban Luka-luka' = SUM ( Bencana[Luka-luka] )
+		formatString: #,0
+		displayFolder: Bencana (BNPB)
+		lineageTag: 0f15c21a-4a30-49b5-a12f-129da66e672b
+
+	measure 'Total Rumah Rusak' = SUM ( Bencana[Rumah Rusak] )
+		formatString: #,0
+		displayFolder: Bencana (BNPB)
+		lineageTag: aac7fd20-070f-4542-8d8c-ff557249e2c6
+
+	measure 'Total Rumah Terendam' = SUM ( Bencana[Rumah Terendam] )
+		formatString: #,0
+		displayFolder: Bencana (BNPB)
+		lineageTag: c2fbfe19-a691-4621-81ea-8886b13e6499
+
+	measure 'Total Fasilitas Rusak' = SUM ( Bencana[Fasilitas Rusak] )
+		formatString: #,0
+		displayFolder: Bencana (BNPB)
+		lineageTag: d40fd4f6-cd41-4121-8dc2-1d5adccd748c
+
+	measure 'Korban Jiwa (Meninggal + Hilang)' = [Korban Meninggal] + [Korban Hilang]
+		formatString: #,0
+		displayFolder: Bencana (BNPB)
+		lineageTag: e07c0a32-c34d-4f97-93b7-b1d51c658c71
+
+	measure '% Data Korban Dilaporkan' = DIVIDE ( CALCULATE ( COUNTROWS ( Bencana ), KEEPFILTERS ( Bencana[Status Data Korban] = "Dilaporkan" ) ), [Jumlah Kejadian] )
+		formatString: 0.0%
+		displayFolder: Bencana (BNPB)
+		lineageTag: 429d6782-26a4-426f-9817-052024684590
+
+	measure 'Kejadian Gempa (BNPB)' = CALCULATE ( [Jumlah Kejadian], KEEPFILTERS ( Bencana[Jenis Bencana] IN { "Gempa Bumi", "Gempa Bumi dan Tsunami" } ) )
+		formatString: #,0
+		displayFolder: Bencana (BNPB)
+		lineageTag: 9e1526ae-b8e6-4415-8a1c-8052057e4c69
+
+	measure 'Meninggal Akibat Gempa' = CALCULATE ( [Korban Meninggal], KEEPFILTERS ( Bencana[Jenis Bencana] IN { "Gempa Bumi", "Gempa Bumi dan Tsunami" } ) )
+		formatString: #,0
+		displayFolder: Bencana (BNPB)
+		lineageTag: dcd35ddb-c6ab-4ad6-8997-54845ee2a838
+
+	measure 'Rumah Rusak Akibat Gempa' = CALCULATE ( [Total Rumah Rusak], KEEPFILTERS ( Bencana[Jenis Bencana] IN { "Gempa Bumi", "Gempa Bumi dan Tsunami" } ) )
+		formatString: #,0
+		displayFolder: Bencana (BNPB)
+		lineageTag: d6dec71b-f422-4690-8f75-d5ea26590be3
+
+	measure 'Nama Provinsi' = SELECTEDVALUE ( Dim_Provinsi[Provinsi], "Beberapa provinsi" )
+		displayFolder: Bencana (BNPB)
+		lineageTag: 86c89af1-42f6-4232-a791-f6b99199bf9a
+
+	measure 'Bujur Provinsi' = IF ( [Jumlah Kejadian] > 0, AVERAGE ( Dim_Provinsi[Bujur] ) )
+		formatString: 0.00
+		displayFolder: Bencana (BNPB)\Peta
+		lineageTag: 4a4f7bd7-b83c-4d63-a463-8e8f4c1cf86d
+
+	measure 'Lintang Provinsi' = IF ( [Jumlah Kejadian] > 0, AVERAGE ( Dim_Provinsi[Lintang] ) )
+		formatString: 0.00
+		displayFolder: Bencana (BNPB)\Peta
+		lineageTag: 541320e6-c639-4ae7-9891-f12353993488
+
+	measure 'Bujur Provinsi (Gempa)' = IF ( [Kejadian Gempa (BNPB)] > 0, AVERAGE ( Dim_Provinsi[Bujur] ) )
+		formatString: 0.00
+		displayFolder: Bencana (BNPB)\Peta
+		lineageTag: 9f080314-c8eb-424a-861c-a9fa737d301d
+
+	measure 'Lintang Provinsi (Gempa)' = IF ( [Kejadian Gempa (BNPB)] > 0, AVERAGE ( Dim_Provinsi[Lintang] ) )
+		formatString: 0.00
+		displayFolder: Bencana (BNPB)\Peta
+		lineageTag: 8d2c7c64-f39b-4b8f-b246-9f8c37b22c55
+
+	column 'ID Kejadian'
+		dataType: int64
+		formatString: 0
+		lineageTag: 8d8ff00c-2822-4d5c-b850-d186a402f916
+		summarizeBy: none
+		sourceColumn: ID Kejadian
+
+		annotation SummarizationSetBy = User
+
+	column 'Kode Kab/Kota'
+		dataType: int64
+		formatString: 0
+		lineageTag: a4ea74b8-54f7-40ab-95cc-b33883d07ae8
+		summarizeBy: none
+		sourceColumn: Kode Kab/Kota
+
+		annotation SummarizationSetBy = User
+
+	column Tanggal
+		dataType: dateTime
+		formatString: dd mmm yyyy
+		lineageTag: c3db4017-37a3-4aa2-8b4b-b4708f4ba150
+		summarizeBy: none
+		sourceColumn: Tanggal
+
+		annotation SummarizationSetBy = User
+
+		annotation UnderlyingDateTimeDataType = Date
+
+	column 'Jenis Bencana'
+		dataType: string
+		lineageTag: baa56c96-d5c5-4e5b-8bc0-32327884d981
+		summarizeBy: none
+		sourceColumn: Jenis Bencana
+
+		annotation SummarizationSetBy = User
+
+	column 'Kelompok Bencana'
+		dataType: string
+		lineageTag: 3e0f768b-cb91-460e-a46b-337d959c9af7
+		summarizeBy: none
+		sourceColumn: Kelompok Bencana
+		sortByColumn: 'Urut Kelompok'
+
+		annotation SummarizationSetBy = User
+
+	column 'Urut Kelompok'
+		dataType: int64
+		isHidden
+		formatString: 0
+		lineageTag: a450ae7b-144e-488c-90e6-8ed6afa4347c
+		summarizeBy: none
+		sourceColumn: Urut Kelompok
+
+		annotation SummarizationSetBy = User
+
+	column Kabupaten/Kota
+		dataType: string
+		lineageTag: 67e0584a-80d1-46c5-9ba8-74a91e2a1cc0
+		summarizeBy: none
+		sourceColumn: Kabupaten/Kota
+
+		annotation SummarizationSetBy = User
+
+	column 'Provinsi Key'
+		dataType: string
+		isHidden
+		lineageTag: ee2b46a8-8214-4d39-b069-889daa5d8841
+		summarizeBy: none
+		sourceColumn: Provinsi Key
+
+		annotation SummarizationSetBy = User
+
+	column Penyebab
+		dataType: string
+		lineageTag: fa78bd69-3820-47ca-badc-540afe322bd0
+		summarizeBy: none
+		sourceColumn: Penyebab
+
+		annotation SummarizationSetBy = User
+
+	column 'Status Data Korban'
+		dataType: string
+		lineageTag: 94f5e0b5-af02-4f70-b924-5f6ed50d95c8
+		summarizeBy: none
+		sourceColumn: Status Data Korban
+
+		annotation SummarizationSetBy = User
+
+	column Meninggal
+		dataType: int64
+		formatString: #,0
+		lineageTag: ba5571fb-e583-401f-b882-42e9748f5720
+		summarizeBy: sum
+		sourceColumn: Meninggal
+
+		annotation SummarizationSetBy = User
+
+	column Hilang
+		dataType: int64
+		formatString: #,0
+		lineageTag: ef9c0e73-4939-44b0-8eb7-1f62fb3ee0aa
+		summarizeBy: sum
+		sourceColumn: Hilang
+
+		annotation SummarizationSetBy = User
+
+	column Luka-luka
+		dataType: int64
+		formatString: #,0
+		lineageTag: 98a40023-6bee-45f9-a59c-fb17069dd0b3
+		summarizeBy: sum
+		sourceColumn: Luka-luka
+
+		annotation SummarizationSetBy = User
+
+	column 'Rumah Rusak'
+		dataType: int64
+		formatString: #,0
+		lineageTag: 0405044b-35db-4b8b-b857-7e1f2c6e44bb
+		summarizeBy: sum
+		sourceColumn: Rumah Rusak
+
+		annotation SummarizationSetBy = User
+
+	column 'Rumah Terendam'
+		dataType: int64
+		formatString: #,0
+		lineageTag: 4d03a762-547d-463d-a26d-b31cdce3ef73
+		summarizeBy: sum
+		sourceColumn: Rumah Terendam
+
+		annotation SummarizationSetBy = User
+
+	column 'Fasilitas Rusak'
+		dataType: int64
+		formatString: #,0
+		lineageTag: d546e463-bd9f-49c4-9832-1560ee7cc033
+		summarizeBy: sum
+		sourceColumn: Fasilitas Rusak
+
+		annotation SummarizationSetBy = User
+
+	partition Bencana = m
+		mode: import
+		source =
+				let
+				    // Sumber: rekap kejadian bencana BNPB (Excel)
+				    Sumber = Excel.Workbook(File.Contents(Folder_Data & "data_bencana.xlsx"), null, true),
+				    Sheet = Sumber{[Item = "Sheet1", Kind = "Sheet"]}[Data],
+				    Header = Table.PromoteHeaders(Sheet, [PromoteAllScalars = true]),
+				    Tipe = Table.TransformColumnTypes(Header, {{"city_id", Int64.Type}, {"date", type date}, {"disaster_type", type text}, {"city", type text}, {"province", type text}, {"cause", type text}, {"death", type number}, {"missing_person", type number}, {"injured_person", type number}, {"damaged_house", type number}, {"flooded_house", type number}, {"damaged_facility", type number}}, "en-US"),
+				    // Periode analisis disamakan dengan BMKG: 1 Jan 2018 s.d. 31 Des 2022
+				    Periode = Table.SelectRows(Tipe, each [date] >= #date(2018, 1, 1) and [date] <= #date(2022, 12, 31)),
+				    // Nilai pecahan = hasil imputasi rata-rata oleh penyusun dataset -> dianggap tidak dilaporkan (null)
+				    Status = Table.AddColumn(Periode, "Status Data Korban", each if [death] = null or Number.Mod([death], 1) <> 0 then "Imputasi (dikosongkan)" else "Dilaporkan", type text),
+				    Bersih = Table.TransformColumns(Status, List.Transform({"death", "missing_person", "injured_person", "damaged_house", "flooded_house", "damaged_facility"}, (c) => {c, each if _ = null or Number.Mod(_, 1) <> 0 then null else Int64.From(_), Int64.Type})),
+				    PetaJenis = [
+				        #"BANJIR" = "Banjir",
+				        #"CUACA EKSTREM" = "Cuaca Ekstrem",
+				        #"TANAH LONGSOR" = "Tanah Longsor",
+				        #"KEBAKARAN HUTAN DAN LAHAN" = "Kebakaran Hutan dan Lahan",
+				        #"PUTING BELIUNG" = "Puting Beliung",
+				        #"KEKERINGAN" = "Kekeringan",
+				        #"GEMPA BUMI" = "Gempa Bumi",
+				        #"GELOMBANG PASANG / ABRASI" = "Gelombang Pasang/Abrasi",
+				        #"GELOMBANG PASANG DAN ABRASI" = "Gelombang Pasang/Abrasi",
+				        #"ERUPSI GUNUNG API" = "Erupsi Gunung Api",
+				        #"LETUSAN GUNUNG API" = "Erupsi Gunung Api",
+				        #"TSUNAMI" = "Tsunami",
+				        #"GEMPA BUMI DAN TSUNAMI" = "Gempa Bumi dan Tsunami"
+				    ],
+				    Jenis = Table.AddColumn(Bersih, "Jenis Bencana", each Record.FieldOrDefault(PetaJenis, Text.Upper(Text.Trim([disaster_type])), Text.Proper([disaster_type])), type text),
+				    Kelompok = Table.AddColumn(Jenis, "Kelompok Bencana", each if List.Contains({"Gempa Bumi", "Gempa Bumi dan Tsunami", "Tsunami", "Erupsi Gunung Api"}, [Jenis Bencana]) then "Geologi" else if List.Contains({"Kekeringan", "Kebakaran Hutan dan Lahan"}, [Jenis Bencana]) then "Hidrometeorologi Kering" else "Hidrometeorologi Basah", type text),
+				    UrutKelompok = Table.AddColumn(Kelompok, "Urut Kelompok", each if [Kelompok Bencana] = "Geologi" then 1 else if [Kelompok Bencana] = "Hidrometeorologi Kering" then 2 else 3, Int64.Type),
+				    // Seragamkan ejaan provinsi agar cocok dengan Dim_Provinsi
+				    ProvKey = Table.AddColumn(UrutKelompok, "Provinsi Key", each let p = Text.Upper(Text.Trim([province])) in if p = "P A P U A" then "PAPUA" else if p = "DI YOGYAKARTA" then "DAERAH ISTIMEWA YOGYAKARTA" else p, type text),
+				    Kota = Table.AddColumn(ProvKey, "Kabupaten/Kota", each Text.Proper(Text.Trim([city])), type text),
+				    Penyebab = Table.AddColumn(Kota, "Penyebab", each if [cause] = null then null else Text.Trim(Text.Remove([cause], {"•", "●"})), type text),
+				    Hapus = Table.RemoveColumns(Penyebab, {"disaster_type", "city", "province", "cause"}),
+				    Ganti = Table.RenameColumns(Hapus, {{"city_id", "Kode Kab/Kota"}, {"date", "Tanggal"}, {"death", "Meninggal"}, {"missing_person", "Hilang"}, {"injured_person", "Luka-luka"}, {"damaged_house", "Rumah Rusak"}, {"flooded_house", "Rumah Terendam"}, {"damaged_facility", "Fasilitas Rusak"}}),
+				    Indeks = Table.AddIndexColumn(Ganti, "ID Kejadian", 1, 1, Int64.Type)
+				in
+				    Indeks
+
+	annotation PBI_ResultType = Table
+

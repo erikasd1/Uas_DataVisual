@@ -1,0 +1,34 @@
+table Dim_Pulau
+	lineageTag: e9f0e52c-7045-47f6-8c5d-01554f51dc17
+
+	column Pulau
+		dataType: string
+		isKey
+		lineageTag: 8710875c-cdd1-4864-aa54-121379324062
+		summarizeBy: none
+		sourceColumn: Pulau
+		sortByColumn: 'Urut Pulau'
+
+		annotation SummarizationSetBy = User
+
+	column 'Urut Pulau'
+		dataType: int64
+		isHidden
+		formatString: 0
+		lineageTag: caffa40d-eee1-49ab-b7bd-1f5aa16c043e
+		summarizeBy: none
+		sourceColumn: Urut Pulau
+
+		annotation SummarizationSetBy = User
+
+	partition Dim_Pulau = m
+		mode: import
+		source =
+				let
+				    // Dimensi pulau/kepulauan besar - penghubung Gempa dan Bencana
+				    Sumber = #table(type table [Pulau = text, #"Urut Pulau" = Int64.Type], {{"Sumatera", 1}, {"Jawa", 2}, {"Bali & Nusa Tenggara", 3}, {"Kalimantan", 4}, {"Sulawesi", 5}, {"Maluku", 6}, {"Papua", 7}, {"Luar Indonesia", 8}})
+				in
+				    Sumber
+
+	annotation PBI_ResultType = Table
+

@@ -1,0 +1,24 @@
+model Model
+	culture: en-US
+	defaultPowerBIDataSourceVersion: powerBI_V3
+	discourageImplicitMeasures
+	sourceQueryCulture: en-ID
+	valueFilterBehavior: independent
+	dataAccessOptions
+		legacyRedirects
+		returnErrorValuesAsNull
+
+annotation __PBI_TimeIntelligenceEnabled = 0
+
+annotation PBI_QueryOrder = ["Folder_Data","Dim_Tanggal","Dim_Pulau","Dim_Provinsi","Gempa","Bencana"]
+
+annotation PBI_ProTooling = ["DevMode"]
+
+ref table Gempa
+ref table Bencana
+ref table Dim_Provinsi
+ref table Dim_Pulau
+ref table Dim_Tanggal
+
+ref cultureInfo en-US
+

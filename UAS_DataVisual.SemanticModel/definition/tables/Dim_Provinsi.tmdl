@@ -1,0 +1,122 @@
+table Dim_Provinsi
+	lineageTag: 16cb378f-8d02-43b0-a91a-bc70cc973ae6
+
+	column 'Kode BPS'
+		dataType: int64
+		formatString: 0
+		lineageTag: 30923f3a-b56c-40a5-855a-ba348550f803
+		summarizeBy: none
+		sourceColumn: Kode BPS
+
+		annotation SummarizationSetBy = User
+
+	column 'Provinsi Key'
+		dataType: string
+		isHidden
+		isKey
+		lineageTag: 7616d9a7-c62f-4cbc-badf-03056395a5a0
+		summarizeBy: none
+		sourceColumn: Provinsi Key
+
+		annotation SummarizationSetBy = User
+
+	column Provinsi
+		dataType: string
+		lineageTag: a5f2764a-411c-419a-8bce-a5e2c87a392c
+		dataCategory: StateOrProvince
+		summarizeBy: none
+		sourceColumn: Provinsi
+		sortByColumn: 'Kode BPS'
+
+		annotation SummarizationSetBy = User
+
+	column 'Ibu Kota'
+		dataType: string
+		lineageTag: 98d2c895-5ad9-4a5c-b921-18c54c79446f
+		dataCategory: City
+		summarizeBy: none
+		sourceColumn: Ibu Kota
+
+		annotation SummarizationSetBy = User
+
+	column Pulau
+		dataType: string
+		isHidden
+		lineageTag: 36b0ab3b-bfbc-4fc5-a717-ae7de6e52377
+		summarizeBy: none
+		sourceColumn: Pulau
+
+		annotation SummarizationSetBy = User
+
+	column Lintang
+		dataType: double
+		formatString: 0.00
+		lineageTag: 76972435-9fbb-4a0f-87c7-d761b9ff5ed0
+		dataCategory: Latitude
+		summarizeBy: none
+		sourceColumn: Lintang
+
+		annotation SummarizationSetBy = User
+
+	column Bujur
+		dataType: double
+		formatString: 0.00
+		lineageTag: 2ebe886b-a45e-4760-82d5-76d4c36e4be8
+		dataCategory: Longitude
+		summarizeBy: none
+		sourceColumn: Bujur
+
+		annotation SummarizationSetBy = User
+
+	partition Dim_Provinsi = m
+		mode: import
+		source =
+				let
+				    // Dimensi provinsi + koordinat ibu kota (titik peta dampak bencana)
+				    Sumber = #table(
+				        type table [#"Kode BPS" = Int64.Type, #"Provinsi Key" = text, Provinsi = text, #"Ibu Kota" = text, Pulau = text, Lintang = number, Bujur = number],
+				        {
+				        {11, "ACEH", "Aceh", "Banda Aceh", "Sumatera", 5.55, 95.32},
+				        {12, "SUMATERA UTARA", "Sumatera Utara", "Medan", "Sumatera", 3.59, 98.67},
+				        {13, "SUMATERA BARAT", "Sumatera Barat", "Padang", "Sumatera", -0.95, 100.35},
+				        {14, "RIAU", "Riau", "Pekanbaru", "Sumatera", 0.51, 101.45},
+				        {15, "JAMBI", "Jambi", "Jambi", "Sumatera", -1.61, 103.61},
+				        {16, "SUMATERA SELATAN", "Sumatera Selatan", "Palembang", "Sumatera", -2.99, 104.76},
+				        {17, "BENGKULU", "Bengkulu", "Bengkulu", "Sumatera", -3.8, 102.27},
+				        {18, "LAMPUNG", "Lampung", "Bandar Lampung", "Sumatera", -5.43, 105.26},
+				        {19, "KEPULAUAN BANGKA BELITUNG", "Kep. Bangka Belitung", "Pangkalpinang", "Sumatera", -2.13, 106.11},
+				        {21, "KEPULAUAN RIAU", "Kepulauan Riau", "Tanjungpinang", "Sumatera", 0.92, 104.45},
+				        {31, "DKI JAKARTA", "DKI Jakarta", "Jakarta", "Jawa", -6.2, 106.85},
+				        {32, "JAWA BARAT", "Jawa Barat", "Bandung", "Jawa", -6.91, 107.61},
+				        {33, "JAWA TENGAH", "Jawa Tengah", "Semarang", "Jawa", -6.97, 110.42},
+				        {34, "DAERAH ISTIMEWA YOGYAKARTA", "DI Yogyakarta", "Yogyakarta", "Jawa", -7.8, 110.37},
+				        {35, "JAWA TIMUR", "Jawa Timur", "Surabaya", "Jawa", -7.25, 112.75},
+				        {36, "BANTEN", "Banten", "Serang", "Jawa", -6.12, 106.15},
+				        {51, "BALI", "Bali", "Denpasar", "Bali & Nusa Tenggara", -8.65, 115.22},
+				        {52, "NUSA TENGGARA BARAT", "Nusa Tenggara Barat", "Mataram", "Bali & Nusa Tenggara", -8.58, 116.12},
+				        {53, "NUSA TENGGARA TIMUR", "Nusa Tenggara Timur", "Kupang", "Bali & Nusa Tenggara", -10.18, 123.61},
+				        {61, "KALIMANTAN BARAT", "Kalimantan Barat", "Pontianak", "Kalimantan", -0.03, 109.33},
+				        {62, "KALIMANTAN TENGAH", "Kalimantan Tengah", "Palangka Raya", "Kalimantan", -2.21, 113.92},
+				        {63, "KALIMANTAN SELATAN", "Kalimantan Selatan", "Banjarbaru", "Kalimantan", -3.44, 114.83},
+				        {64, "KALIMANTAN TIMUR", "Kalimantan Timur", "Samarinda", "Kalimantan", -0.5, 117.15},
+				        {65, "KALIMANTAN UTARA", "Kalimantan Utara", "Tanjung Selor", "Kalimantan", 2.84, 117.37},
+				        {71, "SULAWESI UTARA", "Sulawesi Utara", "Manado", "Sulawesi", 1.47, 124.84},
+				        {72, "SULAWESI TENGAH", "Sulawesi Tengah", "Palu", "Sulawesi", -0.9, 119.87},
+				        {73, "SULAWESI SELATAN", "Sulawesi Selatan", "Makassar", "Sulawesi", -5.14, 119.42},
+				        {74, "SULAWESI TENGGARA", "Sulawesi Tenggara", "Kendari", "Sulawesi", -3.97, 122.51},
+				        {75, "GORONTALO", "Gorontalo", "Gorontalo", "Sulawesi", 0.54, 123.06},
+				        {76, "SULAWESI BARAT", "Sulawesi Barat", "Mamuju", "Sulawesi", -2.68, 118.89},
+				        {81, "MALUKU", "Maluku", "Ambon", "Maluku", -3.7, 128.17},
+				        {82, "MALUKU UTARA", "Maluku Utara", "Sofifi", "Maluku", 0.74, 127.56},
+				        {91, "PAPUA", "Papua", "Jayapura", "Papua", -2.53, 140.72},
+				        {92, "PAPUA BARAT", "Papua Barat", "Manokwari", "Papua", -0.86, 134.06},
+				        {93, "PAPUA SELATAN", "Papua Selatan", "Merauke", "Papua", -8.49, 140.4},
+				        {94, "PAPUA TENGAH", "Papua Tengah", "Nabire", "Papua", -3.37, 135.5},
+				        {95, "PAPUA PEGUNUNGAN", "Papua Pegunungan", "Wamena", "Papua", -4.1, 138.95},
+				        {96, "PAPUA BARAT DAYA", "Papua Barat Daya", "Sorong", "Papua", -0.88, 131.26}
+				        })
+				in
+				    Sumber
+
+	annotation PBI_ResultType = Table
+

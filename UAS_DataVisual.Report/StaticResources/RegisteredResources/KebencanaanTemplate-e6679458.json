@@ -1,0 +1,176 @@
+{
+  "name": "KebencanaanTemplate-e6679458.json",
+  "dataColors": [
+    "#CE72F1",
+    "#1DEBE5",
+    "#4491D9",
+    "#AB6FF4",
+    "#FFC1CB",
+    "#EB5559",
+    "#AE3535",
+    "#8E1F20",
+    "#26B0D2",
+    "#14A086",
+    "#F4A259",
+    "#5C6B73"
+  ],
+  "foreground": "#1F1F2E",
+  "background": "#FFFFFF",
+  "tableAccent": "#262A76",
+  "maximum": "#262A76",
+  "center": "#8E1F20",
+  "minimum": "#F1F1F1",
+  "good": "#14A086",
+  "neutral": "#F4A259",
+  "bad": "#EB5559",
+  "textClasses": {
+    "callout": {
+      "fontSize": 24,
+      "fontFace": "Segoe UI Semibold",
+      "color": "#7A3FA0"
+    },
+    "title": {
+      "fontSize": 14,
+      "fontFace": "Segoe UI Semibold",
+      "color": "#1F1F2E"
+    },
+    "header": {
+      "fontSize": 12,
+      "fontFace": "Segoe UI Semibold",
+      "color": "#1F1F2E"
+    },
+    "label": {
+      "fontSize": 12,
+      "fontFace": "Segoe UI",
+      "color": "#5B5B6B"
+    },
+    "smallLabel": {
+      "fontSize": 12
+    },
+    "largeLabel": {
+      "fontSize": 12
+    }
+  },
+  "visualStyles": {
+    "*": {
+      "*": {
+        "border": [
+          {
+            "show": true,
+            "color": {
+              "solid": {
+                "color": "#CCCCCC"
+              }
+            },
+            "radius": 20
+          }
+        ],
+        "background": [
+          {
+            "show": true,
+            "color": {
+              "solid": {
+                "color": "#FFFFFF"
+              }
+            },
+            "transparency": 18
+          }
+        ],
+        "dropShadow": [
+          {
+            "show": false
+          }
+        ],
+        "padding": [
+          {
+            "top": 8,
+            "bottom": 8,
+            "left": 10,
+            "right": 10
+          }
+        ],
+        "title": [
+          {
+            "fontSize": 14
+          }
+        ],
+        "subTitle": [
+          {
+            "fontSize": 12
+          }
+        ],
+        "categoryAxis": [
+          {
+            "fontSize": 12,
+            "titleFontSize": 12
+          }
+        ],
+        "valueAxis": [
+          {
+            "fontSize": 12,
+            "titleFontSize": 12
+          }
+        ],
+        "legend": [
+          {
+            "fontSize": 12
+          }
+        ],
+        "labels": [
+          {
+            "fontSize": 12
+          }
+        ],
+        "categoryLabels": [
+          {
+            "fontSize": 12
+          }
+        ],
+        "visualTooltip": [
+          {
+            "titleFontSize": 12,
+            "valueFontSize": 12
+          }
+        ]
+      }
+    },
+    "page": {
+      "*": {
+        "background": [
+          {
+            "color": {
+              "solid": {
+                "color": "#000003"
+              }
+            },
+            "transparency": 0
+          }
+        ],
+        "outspace": [
+          {
+            "color": {
+              "solid": {
+                "color": "#000003"
+              }
+            },
+            "transparency": 0
+          }
+        ]
+      }
+    },
+    "slicer": {
+      "*": {
+        "items": [
+          {
+            "textSize": 12
+          }
+        ],
+        "header": [
+          {
+            "textSize": 12
+          }
+        ]
+      }
+    }
+  }
+}

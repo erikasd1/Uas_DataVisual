@@ -1,0 +1,119 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/report/3.4.0/schema.json",
+  "themeCollection": {
+    "baseTheme": {
+      "name": "CY26SU07",
+      "reportVersionAtImport": {
+        "visual": "2.11.0",
+        "report": "3.4.0",
+        "page": "2.3.1"
+      },
+      "type": "SharedResources"
+    },
+    "customTheme": {
+      "name": "KebencanaanTemplate-e6679458.json",
+      "reportVersionAtImport": {
+        "visual": "2.11.0",
+        "report": "3.4.0",
+        "page": "2.3.1"
+      },
+      "type": "RegisteredResources"
+    }
+  },
+  "objects": {
+    "section": [
+      {
+        "properties": {
+          "verticalAlignment": {
+            "expr": {
+              "Literal": {
+                "Value": "'Top'"
+              }
+            }
+          }
+        }
+      }
+    ],
+    "outspacePane": [
+      {
+        "properties": {
+          "expanded": {
+            "expr": {
+              "Literal": {
+                "Value": "false"
+              }
+            }
+          }
+        }
+      }
+    ]
+  },
+  "resourcePackages": [
+    {
+      "name": "SharedResources",
+      "type": "SharedResources",
+      "items": [
+        {
+          "name": "CY26SU07",
+          "path": "BaseThemes/CY26SU07.json",
+          "type": "BaseTheme"
+        }
+      ]
+    },
+    {
+      "name": "RegisteredResources",
+      "type": "RegisteredResources",
+      "items": [
+        {
+          "name": "bg-gelap.png",
+          "path": "bg-gelap.png",
+          "type": "Image"
+        },
+        {
+          "name": "KebencanaanTemplate-e6679458.json",
+          "path": "KebencanaanTemplate-e6679458.json",
+          "type": "CustomTheme"
+        },
+        {
+          "name": "peta-p2_episenter.png",
+          "path": "peta-p2_episenter.png",
+          "type": "Image"
+        },
+        {
+          "name": "peta-p2_kepadatan.png",
+          "path": "peta-p2_kepadatan.png",
+          "type": "Image"
+        },
+        {
+          "name": "peta-p3_provinsi.png",
+          "path": "peta-p3_provinsi.png",
+          "type": "Image"
+        },
+        {
+          "name": "peta-p4_gempa6.png",
+          "path": "peta-p4_gempa6.png",
+          "type": "Image"
+        },
+        {
+          "name": "peta-p4_rusak.png",
+          "path": "peta-p4_rusak.png",
+          "type": "Image"
+        },
+        {
+          "name": "sidebar-kebencanaan.png",
+          "path": "sidebar-kebencanaan.png",
+          "type": "Image"
+        }
+      ]
+    }
+  ],
+  "settings": {
+    "useStylableVisualContainerHeader": true,
+    "exportDataMode": "AllowSummarized",
+    "defaultDrillFilterOtherVisuals": true,
+    "allowChangeFilterTypes": true,
+    "useEnhancedTooltips": true,
+    "useDefaultAggregateDisplayName": true
+  },
+  "linguisticSchemaSyncVersion": 2
+}
